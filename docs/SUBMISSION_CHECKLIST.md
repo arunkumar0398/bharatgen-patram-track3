@@ -4,7 +4,7 @@
 - [x] Public Kaggle notebook: https://www.kaggle.com/code/rudra4shiva/bharatgen-patram-1-5-textbook-reconciliation?scriptVersionId=387406905
 - [x] Two-page write-up and demo script in docs/
 - [x] Version 6 metric summaries in evidence/v6/
-- [ ] Copy raw Version 6 predictions and supporting evidence into evidence/v6/ and verify checksums
+- [x] Import raw Version 6 predictions and supporting evidence into evidence/v6/ and verify SHA-256 checksums
 - [ ] Record and upload a video of at most three minutes, then add its URL to README.md
 - [ ] Verify the public repository and run the evaluation from a clean environment
 - [ ] Submit the repository, evaluation evidence, video and write-up on HackerEarth
