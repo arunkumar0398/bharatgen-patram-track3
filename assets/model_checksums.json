@@ -1,0 +1,31 @@
+{
+  "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+  "sha256": {
+    ".gitattributes": "9f6bb0e7d399b1b6d1d653bd71fd6331d69b7201e6f478a0f3eeed818928fbcd",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "04ad603897861ab59a9aebe7a3f8e96d3e9045d9fa34b9a66c38b7431a913eb6",
+    "README.md": "ea06e052a874f44cd5b5d68e6a6521b4b31e82548af83676bcf07f090284fd5b",
+    "added_tokens.json": "a095ac062971e2eb99b00e8044e0576e74d68b52ac75a249be7bf220bf604aa5",
+    "chat_template.jinja": "3a3e4d5248a65ea4e94ea302cfb262f1288654ffc3eb069f26ca4f7512bf2104",
+    "config.json": "d4191f063236fd7d951b92af58b087cf6a2e544b32cb2696713a99847678b002",
+    "configuration_patram15.py": "c1dd6bd386711cd6ffc7f1fe21400a072ce25dbd7759de5b7ae4dbf37191ed6d",
+    "generation_config.json": "0b80156d50a8afada60c988157f3fbf12abf7c0d21907352e85d3cba899c870d",
+    "image_processing_patram15.py": "0593eae724a3249930e8d4b4fdbd8ef4cf76b6177253effecbf8e332f1ca1504",
+    "merges.txt": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
+    "model-00001-of-00003.safetensors": "d9845d118eb2975699d9c0327d91e610e9b69f5b41a0849bf309806d334b81cf",
+    "model-00002-of-00003.safetensors": "67f66d932e7ce6ce76216c9645222f28b4a8ab21ffbe9b662254cd0831d07678",
+    "model-00003-of-00003.safetensors": "1b34294b38bc6f7e16f45a5f044162785aff17323857cd64df77b5a88f6055b3",
+    "model.safetensors.index.json": "9b85b2e13d75d8a7a58c6e920d0f21cd75b80537a21510841e88b0e009ef3ee3",
+    "modeling_patram15.py": "c5b8fcd7c7a8b39085ae2f905bef717e10a7544b39d65aa56c171375462c8275",
+    "preprocessor_config.json": "108542a4afaef43df1f5b8c1cf0edd40b4c1c61edaf335407703b9c35ac9cd61",
+    "processing_patram15.py": "7792b35d2221507eae224695cd16426b888aac3a8ee8243eb4c76865b0550265",
+    "processor_config.json": "911f5731440db18d33062e29a356034c1767eb9696961bcd494f3d155ed1406f",
+    "special_tokens_map.json": "70a0439bd4b4258c49ef9fa394a52166f6494ef99a331c5b013ca0e7600d9a11",
+    "tokenizer.json": "66a2ca893023286be67ffec59c9c565e16a8479253822efbd1838cf29795885a",
+    "tokenizer_config.json": "eb752aad122acda7fa2c87c10eebdc64dbcab66b3862506e93e29514902435a2",
+    "video_preprocessor_config.json": "b9aedb6b450a1822bbd47637ce029e3e4306c3f5256cb65cc38a209fe23fdfea",
+    "video_processing_patram15.py": "86260ac3f3f03aa0ceed601f06ec64b9fc572804b83c76b7f2d5eef3c1958609",
+    "vision_ops_patram15.py": "ca428a5da4781b1cbf53b54857d738c612d35acd47bc43dbb0d96da4b63d5d08",
+    "vocab.json": "a9fc20cb100397eb2f8ee81ece70fa392cff1fc13c4944bfa405a779cfa2bed8"
+  }
+}

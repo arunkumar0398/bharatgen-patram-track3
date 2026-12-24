@@ -1,0 +1,6 @@
+assets/model/
+assets/cord/*.png
+__pycache__/
+*.pyc
+.env
+.kaggle/

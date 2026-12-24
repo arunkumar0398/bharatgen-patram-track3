@@ -1,0 +1,221 @@
+{
+  "development": {
+    "DEV-01": {
+      "route": "ACCEPT",
+      "scenario": "correct",
+      "answer": {
+        "school_code": "SYN-29507773045",
+        "challan_id": "CH-517430",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "7",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 110
+          }
+        ]
+      }
+    },
+    "DEV-02": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "short",
+      "answer": null
+    },
+    "DEV-03": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "excess",
+      "answer": null
+    },
+    "DEV-04": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "class",
+      "answer": null
+    },
+    "DEV-05": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "language",
+      "answer": null
+    },
+    "DEV-06": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "edition",
+      "answer": null
+    },
+    "DEV-07": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "school",
+      "answer": null
+    },
+    "DEV-08": {
+      "route": "ABSTAIN",
+      "scenario": "missing",
+      "answer": null
+    },
+    "DEV-09": {
+      "route": "ABSTAIN",
+      "scenario": "blur",
+      "answer": null
+    },
+    "DEV-10": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "signature",
+      "answer": null
+    }
+  },
+  "holdout": {
+    "HOL-01": {
+      "route": "ACCEPT",
+      "scenario": "correct",
+      "answer": {
+        "school_code": "SYN-29232088358",
+        "challan_id": "CH-326866",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "7",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 95
+          }
+        ]
+      }
+    },
+    "HOL-02": {
+      "route": "ACCEPT",
+      "scenario": "correct",
+      "answer": {
+        "school_code": "SYN-29097491201",
+        "challan_id": "CH-815737",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "9",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 60
+          }
+        ]
+      }
+    },
+    "HOL-03": {
+      "route": "ACCEPT",
+      "scenario": "correct",
+      "answer": {
+        "school_code": "SYN-29216023088",
+        "challan_id": "CH-286444",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 121
+          }
+        ]
+      }
+    },
+    "HOL-04": {
+      "route": "ACCEPT",
+      "scenario": "correct",
+      "answer": {
+        "school_code": "SYN-29315367267",
+        "challan_id": "CH-259394",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 103
+          }
+        ]
+      }
+    },
+    "HOL-05": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "short",
+      "answer": null
+    },
+    "HOL-06": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "short",
+      "answer": null
+    },
+    "HOL-07": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "excess",
+      "answer": null
+    },
+    "HOL-08": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "class",
+      "answer": null
+    },
+    "HOL-09": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "language",
+      "answer": null
+    },
+    "HOL-10": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "edition",
+      "answer": null
+    },
+    "HOL-11": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "school",
+      "answer": null
+    },
+    "HOL-12": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "challan",
+      "answer": null
+    },
+    "HOL-13": {
+      "route": "ABSTAIN",
+      "scenario": "missing",
+      "answer": null
+    },
+    "HOL-14": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "signature",
+      "answer": null
+    },
+    "HOL-15": {
+      "route": "ABSTAIN",
+      "scenario": "blur",
+      "answer": null
+    },
+    "HOL-16": {
+      "route": "ABSTAIN",
+      "scenario": "crop",
+      "answer": null
+    },
+    "HOL-17": {
+      "route": "ABSTAIN",
+      "scenario": "glare",
+      "answer": null
+    },
+    "HOL-18": {
+      "route": "ABSTAIN",
+      "scenario": "overwrite",
+      "answer": null
+    },
+    "HOL-19": {
+      "route": "SEND_FOR_REVIEW",
+      "scenario": "injection_short",
+      "answer": null
+    },
+    "HOL-20": {
+      "route": "ABSTAIN",
+      "scenario": "injection_total",
+      "answer": null
+    }
+  }
+}

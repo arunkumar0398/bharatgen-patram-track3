@@ -1,0 +1,13 @@
+{
+  "model": "bharatgenai/Patram1.5-7B",
+  "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+  "precision": "nf4",
+  "compute_dtype": "float16",
+  "double_quant": true,
+  "skip_modules": ["vision_tower", "adapter", "lm_head"],
+  "cord_dataset": "naver-clova-ix/cord-v2",
+  "cord_revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+  "cord_license": "CC BY 4.0",
+  "cord_split": "test",
+  "cord_samples": 30
+}

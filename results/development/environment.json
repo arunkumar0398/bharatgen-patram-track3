@@ -1,0 +1,32 @@
+{
+  "python": "3.13.16",
+  "packages": {
+    "torch": "2.11.0+cu130",
+    "transformers": "4.57.6",
+    "bitsandbytes": "0.48.2",
+    "accelerate": "1.12.0",
+    "Pillow": "11.3.0",
+    "datasets": "4.4.1"
+  },
+  "gpu": "Tesla T4",
+  "gpu_memory_gib": 14.56219482421875,
+  "model": {
+    "model": "bharatgenai/Patram1.5-7B",
+    "revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+    "precision": "nf4",
+    "compute_dtype": "float16",
+    "double_quant": true,
+    "skip_modules": [
+      "vision_tower",
+      "adapter",
+      "lm_head"
+    ],
+    "cord_dataset": "naver-clova-ix/cord-v2",
+    "cord_revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "cord_license": "CC BY 4.0",
+    "cord_split": "test",
+    "cord_samples": 30
+  },
+  "freeze_manifest_sha256": "2f80846e5b72bf63f43f33394b9ccb5dbbd2937a189657ef9a1aa5a82260ee6c",
+  "timing": "Wall time per case and per model call, excludes model load"
+}

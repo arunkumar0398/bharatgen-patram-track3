@@ -1,0 +1,10 @@
+Original ZIP SHA-256: 90914a7e6ee22dae6335b1175a6858fcf16bbbcda992f4ace47b8e16ea0be619
+Frozen original sources and inputs retained.
+Local unit tests: 9 passed (including mocked CORD restoration and hash failures).
+Project checksum verification: passed.
+Python compilation: passed.
+Saved-response rescore: completed without GPU.
+Actual CORD download: not verified locally. This environment lacks datasets and
+does not allow direct Hugging Face access. Run the pinned restoration on Kaggle
+or another network-enabled environment.
+Fresh CUDA inference: not run.

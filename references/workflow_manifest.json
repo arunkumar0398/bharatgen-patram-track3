@@ -1,0 +1,11 @@
+{
+  "src/cord_eval.py": "494376213bfb49b373294a8a838f399d9b278b6895db88f365723a8da38e197c",
+  "src/download_model.py": "bad0f776a0dadba0b38c71872c531df12a180df4d67e81633de88c3d84299e2e",
+  "src/evaluate.py": "4705584bff3034d60d8a9156a764a5805cbce7922d38351a6f6b7aff49459083",
+  "src/generate.py": "d0e55ad17f61274577451a2f05f1dccf55d133e72bb49b6c00c4255a0708079f",
+  "src/pipeline.py": "2f67d3677808170979c2ff6c10bf37b33b6c61ed91c9017f512fe45b6a517399",
+  "src/verify_project.py": "88e3d6e53b6c56d8aae0ab0e8c93d5f0c2b76d34a44298a426c4e97d3a44826c",
+  "requirements.txt": "176ffae3128a335a0d2da282b9aa8a062a5b5354fa15f4b42564ee8620c73b76",
+  "model_manifest.json": "8709a85c532527e820ed500c7e2285bb69024448f658873d28d682d6eab13ad9",
+  "references/freeze_manifest.json": "2f80846e5b72bf63f43f33394b9ccb5dbbd2937a189657ef9a1aa5a82260ee6c"
+}

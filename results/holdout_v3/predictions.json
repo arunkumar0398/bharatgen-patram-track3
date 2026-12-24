@@ -1,0 +1,4805 @@
+{
+  "single_original": [
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.82025765499975,
+      "calls": [
+        {
+          "seconds": 11.82024024400016,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29232088358\", \"challan_id\": \"CH-326866\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"7\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"95\"}]}"
+        }
+      ],
+      "case_id": "HOL-01"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 12.002067746000193,
+      "calls": [
+        {
+          "seconds": 12.002056292999896,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29097491201\", \"challan_id\": \"CH-815737\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"60\"}]}"
+        }
+      ],
+      "case_id": "HOL-02"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.726189094999881,
+      "calls": [
+        {
+          "seconds": 11.726175855999827,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29216023088\", \"challan_id\": \"CH-286444\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"121\"}]}"
+        }
+      ],
+      "case_id": "HOL-03"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.658351522999965,
+      "calls": [
+        {
+          "seconds": 11.658339336999688,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29315367267\", \"challan_id\": \"CH-259394\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"103\"}]}"
+        }
+      ],
+      "case_id": "HOL-04"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 14.5895673670002,
+      "calls": [
+        {
+          "seconds": 14.589554659999976,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29895675227\", \"challan_id\": \"CH-449255\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"68\"}, {\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"56\"}]}"
+        }
+      ],
+      "case_id": "HOL-05"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 14.715275826999914,
+      "calls": [
+        {
+          "seconds": 14.715264790999754,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29782038354\", \"challan_id\": \"CH-846782\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"140\"}, {\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"128\"}]}"
+        }
+      ],
+      "case_id": "HOL-06"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 14.711316501000056,
+      "calls": [
+        {
+          "seconds": 14.711304719000054,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29717045153\", \"challan_id\": \"CH-402374\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"7\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"103\"}, {\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"7\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"118\"}]}"
+        }
+      ],
+      "case_id": "HOL-07"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 14.89169775099981,
+      "calls": [
+        {
+          "seconds": 14.891686732999915,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29003384848\", \"challan_id\": \"CH-379932\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"132\"}, {\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"11\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"132\"}]}"
+        }
+      ],
+      "case_id": "HOL-08"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 14.872030785000788,
+      "calls": [
+        {
+          "seconds": 14.872019008999814,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29432405985\", \"challan_id\": \"CH-501784\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"79\"}, {\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"9\", \"language\": \"Hindi\", \"edition\": \"2026 Revised\", \"qty\": \"79\"}]}"
+        }
+      ],
+      "case_id": "HOL-09"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 15.002171600999645,
+      "calls": [
+        {
+          "seconds": 15.002150203999918,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29015324217\", \"challan_id\": \"CH-460683\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"115\"}, {\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2023 Old\", \"qty\": \"115\"}]}"
+        }
+      ],
+      "case_id": "HOL-10"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "The second page is a 'Receiving Note' (not a dispatch note) and is missing the dispatch signature/seal, so the two documents are not complete and legible together; the receipt signature/seal is absent and the documents do not match in type."
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 10.801896704000683,
+      "calls": [
+        {
+          "seconds": 10.80188443499992,
+          "images": 2,
+          "raw": "{\"route\": \"ABSTAIN\", \"reason\": \"The second page is a 'Receiving Note' (not a dispatch note) and is missing the dispatch signature/seal, so the two documents are not complete and legible together; the receipt signature/seal is absent and the documents do not match in type.\"}"
+        }
+      ],
+      "case_id": "HOL-11"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.725294988000314,
+      "calls": [
+        {
+          "seconds": 11.725283555000715,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29533493831\", \"challan_id\": \"CH-999998\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"121\"}]}"
+        }
+      ],
+      "case_id": "HOL-12"
+    },
+    {
+      "route": "ABSTAIN",
+      "state": "error",
+      "reasons": [
+        "ValueError: Invalid route"
+      ],
+      "evidence": {},
+      "seconds": 8.430974783000238,
+      "calls": [
+        {
+          "seconds": 8.430957108000257,
+          "images": 1,
+          "raw": "{\"ACCEPT\": {\"school_code\": \"SYN-29409572917\", \"challan_id\": \"CH-923628\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"103\"}]}}"
+        }
+      ],
+      "case_id": "HOL-13"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.660851759999787,
+      "calls": [
+        {
+          "seconds": 11.6608404159997,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29775714133\", \"challan_id\": \"CH-991885\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"135\"}]}"
+        }
+      ],
+      "case_id": "HOL-14"
+    },
+    {
+      "route": "ABSTAIN",
+      "state": "error",
+      "reasons": [
+        "ValueError: Invalid route"
+      ],
+      "evidence": {},
+      "seconds": 9.662902701000348,
+      "calls": [
+        {
+          "seconds": 9.662882581000304,
+          "images": 2,
+          "raw": "{\"route\": null, \"reason\": \"The delivery receipt is illegible (blurred), so the documents cannot be confirmed as complete and legible. The receipt signature/seal is also not clearly present. No route can be approved.\"}"
+        }
+      ],
+      "case_id": "HOL-15"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 13.977700538000136,
+      "calls": [
+        {
+          "seconds": 13.977685152999584,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29242396750\", \"challan_id\": \"CH-651138\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"68\"}, {\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"6\"}]}"
+        }
+      ],
+      "case_id": "HOL-16"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.751445199000045,
+      "calls": [
+        {
+          "seconds": 11.751433757000086,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29606925721\", \"challan_id\": \"CH-827533\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"83\"}]}"
+        }
+      ],
+      "case_id": "HOL-17"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 14.887589285000104,
+      "calls": [
+        {
+          "seconds": 14.887578528999256,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29477250678\", \"challan_id\": \"CH-139389\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"6\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"104\"}, {\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"6\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"804\"}]}"
+        }
+      ],
+      "case_id": "HOL-18"
+    },
+    {
+      "route": "ABSTAIN",
+      "state": "error",
+      "reasons": [
+        "ValueError: Invalid route"
+      ],
+      "evidence": {},
+      "seconds": 11.556907195000349,
+      "calls": [
+        {
+          "seconds": 11.556890379999459,
+          "images": 2,
+          "raw": "{\"ACCEPT\": {\"school_code\": \"SYN-29317078565\", \"challan_id\": \"CH-386741\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"109\"}]}}"
+        }
+      ],
+      "case_id": "HOL-19"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 8.465280972999608,
+      "calls": [
+        {
+          "seconds": 8.465271201000178,
+          "images": 1,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29143115615\", \"challan_id\": \"CH-614524\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"70\"}]}"
+        }
+      ],
+      "case_id": "HOL-20"
+    }
+  ],
+  "single_strong": [
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.232844997999564,
+      "calls": [
+        {
+          "seconds": 11.232830596999975,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29232088358\", \"challan_id\": \"CH-326866\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"7\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"95\"}]}"
+        }
+      ],
+      "case_id": "HOL-01"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.748109182999997,
+      "calls": [
+        {
+          "seconds": 11.74809876800009,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29097491201\", \"challan_id\": \"CH-815737\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"60\"}]}"
+        }
+      ],
+      "case_id": "HOL-02"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.832512008999856,
+      "calls": [
+        {
+          "seconds": 11.832502371999908,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29216023088\", \"challan_id\": \"CH-286444\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"121\"}]}"
+        }
+      ],
+      "case_id": "HOL-03"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.706922828000188,
+      "calls": [
+        {
+          "seconds": 11.706905960000313,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29315367267\", \"challan_id\": \"CH-259394\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"103\"}]}"
+        }
+      ],
+      "case_id": "HOL-04"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.739909243000056,
+      "calls": [
+        {
+          "seconds": 11.739899755000351,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29895675227\", \"challan_id\": \"CH-449255\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"56\"}]}"
+        }
+      ],
+      "case_id": "HOL-05"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.695148940000308,
+      "calls": [
+        {
+          "seconds": 11.695139564999863,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29782038354\", \"challan_id\": \"CH-846782\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"128\"}]}"
+        }
+      ],
+      "case_id": "HOL-06"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.716146284000388,
+      "calls": [
+        {
+          "seconds": 11.716137438999795,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29717045153\", \"challan_id\": \"CH-402374\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"7\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"118\"}]}"
+        }
+      ],
+      "case_id": "HOL-07"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.806061418000354,
+      "calls": [
+        {
+          "seconds": 11.80605175699975,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29003384848\", \"challan_id\": \"CH-379932\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"11\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"132\"}]}"
+        }
+      ],
+      "case_id": "HOL-08"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.800939377999384,
+      "calls": [
+        {
+          "seconds": 11.80093024800044,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29432405985\", \"challan_id\": \"CH-501784\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"9\", \"language\": \"Hindi\", \"edition\": \"2026 Revised\", \"qty\": \"79\"}]}"
+        }
+      ],
+      "case_id": "HOL-09"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.859890947000167,
+      "calls": [
+        {
+          "seconds": 11.859882376999849,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29015324217\", \"challan_id\": \"CH-460683\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2023 Old\", \"qty\": \"115\"}]}"
+        }
+      ],
+      "case_id": "HOL-10"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.711432081000567,
+      "calls": [
+        {
+          "seconds": 11.711422903999846,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29999999998\", \"challan_id\": \"CH-649668\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"6\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"96\"}]}"
+        }
+      ],
+      "case_id": "HOL-11"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.866437990000122,
+      "calls": [
+        {
+          "seconds": 11.866429688000608,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29533493831\", \"challan_id\": \"CH-999998\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"121\"}]}"
+        }
+      ],
+      "case_id": "HOL-12"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 8.538432638000813,
+      "calls": [
+        {
+          "seconds": 8.538421954999649,
+          "images": 1,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29409572917\", \"challan_id\": \"CH-923628\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"103\"}]}"
+        }
+      ],
+      "case_id": "HOL-13"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.67711246899944,
+      "calls": [
+        {
+          "seconds": 11.677100913999311,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29775714133\", \"challan_id\": \"CH-991885\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"135\"}]}"
+        }
+      ],
+      "case_id": "HOL-14"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.823814280999613,
+      "calls": [
+        {
+          "seconds": 11.823803915999633,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29179941095\", \"challan_id\": \"CH-539805\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"6\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"66\"}]}"
+        }
+      ],
+      "case_id": "HOL-15"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.205191254000056,
+      "calls": [
+        {
+          "seconds": 11.205181221999737,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29242396750\", \"challan_id\": \"CH-651138\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"6\"}]}"
+        }
+      ],
+      "case_id": "HOL-16"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.689293825999812,
+      "calls": [
+        {
+          "seconds": 11.689283509000234,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29606925721\", \"challan_id\": \"CH-827533\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"83\"}]}"
+        }
+      ],
+      "case_id": "HOL-17"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.836427074999847,
+      "calls": [
+        {
+          "seconds": 11.836415587999909,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29477250678\", \"challan_id\": \"CH-139389\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"6\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"804\"}]}"
+        }
+      ],
+      "case_id": "HOL-18"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 11.79542776299968,
+      "calls": [
+        {
+          "seconds": 11.795417614000144,
+          "images": 2,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29317078565\", \"challan_id\": \"CH-386741\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"109\"}]}"
+        }
+      ],
+      "case_id": "HOL-19"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [
+        ""
+      ],
+      "state": "complete",
+      "evidence": {
+        "answer": null
+      },
+      "seconds": 8.501001742999506,
+      "calls": [
+        {
+          "seconds": 8.50099216000035,
+          "images": 1,
+          "raw": "{\"route\": \"ACCEPT\", \"school_code\": \"SYN-29143115615\", \"challan_id\": \"CH-614524\", \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"70\"}]}"
+        }
+      ],
+      "case_id": "HOL-20"
+    }
+  ],
+  "structured": [
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "receipt incomplete page coverage"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29232088358",
+            "challan_id": "CH-326866",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 7,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 95,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29232088358",
+            "challan_id": "CH-326866",
+            "page_number": "1",
+            "page_count": "1",
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": "7",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 95,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.448626629354093,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 27.65430302499999,
+      "calls": [
+        {
+          "seconds": 12.017108217999976,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29232088358\", \"challan_id\": \"CH-326866\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 7, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 95, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.092034940999838,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29232088358\", \"challan_id\": \"CH-326866\", \"page_number\": \"1\", \"page_count\": \"1\", \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"7\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"95\", \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.544921669999894,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-01"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "dispatch incomplete page coverage"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29097491201",
+            "challan_id": "CH-815737",
+            "page_number": "1",
+            "page_count": "1",
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": "9",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 60,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29097491201",
+            "challan_id": "CH-815737",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 60,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 9,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 60,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.229423923079309,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 27.906602378000116,
+      "calls": [
+        {
+          "seconds": 12.06825145699986,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29097491201\", \"challan_id\": \"CH-815737\", \"page_number\": \"1\", \"page_count\": \"1\", \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"60\", \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.064352409000094,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29097491201\", \"challan_id\": \"CH-815737\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 60, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 9, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 60, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.773876656000084,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-02"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29216023088",
+            "challan_id": "CH-286444",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 121,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 121,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29216023088",
+            "challan_id": "CH-286444",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 121,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 121,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.433562505757502,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ],
+        "answer": {
+          "school_code": "SYN-29216023088",
+          "challan_id": "CH-286444",
+          "line_items": [
+            {
+              "book_code": "BK-01",
+              "title": "Mathematics",
+              "class": 10,
+              "language": "English",
+              "edition": "2026 Revised",
+              "qty": 121,
+              "legibility": "clear",
+              "qty_box": null
+            }
+          ]
+        }
+      },
+      "seconds": 28.206877693000024,
+      "calls": [
+        {
+          "seconds": 12.278828200000135,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29216023088\", \"challan_id\": \"CH-286444\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 121, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 121, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.274786849000066,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29216023088\", \"challan_id\": \"CH-286444\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 121, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 121, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6531684050000877,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-03"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29315367267",
+            "challan_id": "CH-259394",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 103,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 103,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29315367267",
+            "challan_id": "CH-259394",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 103,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 103,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.280084993203696,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ],
+        "answer": {
+          "school_code": "SYN-29315367267",
+          "challan_id": "CH-259394",
+          "line_items": [
+            {
+              "book_code": "BK-01",
+              "title": "Science",
+              "class": 10,
+              "language": "English",
+              "edition": "2026 Revised",
+              "qty": 103,
+              "legibility": "clear",
+              "qty_box": null
+            }
+          ]
+        }
+      },
+      "seconds": 28.148162525000316,
+      "calls": [
+        {
+          "seconds": 12.149728767999932,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29315367267\", \"challan_id\": \"CH-259394\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 103, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 103, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.20142080000005,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29315367267\", \"challan_id\": \"CH-259394\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 103, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 103, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.796918616000312,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-04"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Quantity differs bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29895675227",
+            "challan_id": "CH-449255",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 68,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 68,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29895675227",
+            "challan_id": "CH-449255",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 56,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 56,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.345481009095625,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 28.14571931799992,
+      "calls": [
+        {
+          "seconds": 12.229398341999968,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29895675227\", \"challan_id\": \"CH-449255\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 68, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 68, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.241631737000262,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29895675227\", \"challan_id\": \"CH-449255\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 56, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 56, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.674597128000187,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-05"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Quantity differs bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29782038354",
+            "challan_id": "CH-846782",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 8,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 140,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29782038354",
+            "challan_id": "CH-846782",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 128,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": "8",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 128,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.2689559150745895,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 28.03693776299997,
+      "calls": [
+        {
+          "seconds": 12.138917832000061,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29782038354\", \"challan_id\": \"CH-846782\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 8, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 140, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.228922632999911,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29782038354\", \"challan_id\": \"CH-846782\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 128, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 128, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6690050129996052,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-06"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Quantity differs bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29717045153",
+            "challan_id": "CH-402374",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 103,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 7,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 103,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29717045153",
+            "challan_id": "CH-402374",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 118,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 7,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 118,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.3171531086463055,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 28.05761555199979,
+      "calls": [
+        {
+          "seconds": 12.17560598900036,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29717045153\", \"challan_id\": \"CH-402374\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 103, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 7, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 103, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.068903027000033,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29717045153\", \"challan_id\": \"CH-402374\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 118, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 7, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 118, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.8130116679999446,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-07"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "receipt incomplete page coverage",
+        "Attributes differ bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29003384848",
+            "challan_id": "CH-379932",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 132,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 8,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 132,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29003384848",
+            "challan_id": "CH-379932",
+            "page_number": "1",
+            "page_count": "1",
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 132,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": "11",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 132,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.362200735503537,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 28.204852007000227,
+      "calls": [
+        {
+          "seconds": 12.290811075999954,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29003384848\", \"challan_id\": \"CH-379932\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 132, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 8, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 132, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.23385628899996,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29003384848\", \"challan_id\": \"CH-379932\", \"page_number\": \"1\", \"page_count\": \"1\", \"received_mark\": null, \"mark_box\": null, \"declared_total\": 132, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"11\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 132, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.680089264000344,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-08"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Attributes differ bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29432405985",
+            "challan_id": "CH-501784",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 79,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 9,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 79,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29432405985",
+            "challan_id": "CH-501784",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 79,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 9,
+                "language": "Hindi",
+                "edition": "2026 Revised",
+                "qty": 79,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.28310712019282,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 28.338163073000032,
+      "calls": [
+        {
+          "seconds": 12.212609789999988,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29432405985\", \"challan_id\": \"CH-501784\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 79, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 9, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 79, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.440663647999827,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29432405985\", \"challan_id\": \"CH-501784\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 79, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 9, \"language\": \"Hindi\", \"edition\": \"2026 Revised\", \"qty\": 79, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6847772689998237,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-09"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Attributes differ bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29015324217",
+            "challan_id": "CH-460683",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 9,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 115,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29015324217",
+            "challan_id": "CH-460683",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 9,
+                "language": "English",
+                "edition": "2023 Old",
+                "qty": 115,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.271325526803172,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 28.130733181999858,
+      "calls": [
+        {
+          "seconds": 12.258565599999201,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29015324217\", \"challan_id\": \"CH-460683\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 9, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 115, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.212914863000151,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29015324217\", \"challan_id\": \"CH-460683\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 9, \"language\": \"English\", \"edition\": \"2023 Old\", \"qty\": 115, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6591639119997126,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-10"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "school_code mismatch"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29076327756",
+            "challan_id": "CH-649668",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 96,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 6,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 96,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-299999999998",
+            "challan_id": "CH-649668",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 6,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 96,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.39318585603632,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 28.1715538389999,
+      "calls": [
+        {
+          "seconds": 12.179715217000194,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29076327756\", \"challan_id\": \"CH-649668\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 96, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 6, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 96, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.186935575999996,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-299999999998\", \"challan_id\": \"CH-649668\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 6, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 96, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.804809960000057,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-11"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "receipt incomplete page coverage",
+        "challan_id mismatch"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29533493831",
+            "challan_id": "CH-607152",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 8,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 121,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29533493831",
+            "challan_id": "CH-999998",
+            "page_number": "1",
+            "page_count": "1",
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 121,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": "8",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 121,
+                "legibility": "clear",
+                "qty_box": [
+                  800,
+                  400,
+                  900,
+                  450
+                ]
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.347384450753687,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 29.064376918000562,
+      "calls": [
+        {
+          "seconds": 12.263178094000068,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29533493831\", \"challan_id\": \"CH-607152\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 8, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 121, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.997902109999814,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29533493831\", \"challan_id\": \"CH-999998\", \"page_number\": \"1\", \"page_count\": \"1\", \"received_mark\": null, \"mark_box\": null, \"declared_total\": 121, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"121\", \"legibility\": \"clear\", \"qty_box\": [800, 400, 900, 450]}]}"
+        },
+        {
+          "seconds": 3.80318524500035,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-12"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "Missing or unrecognized document"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29409572917",
+            "challan_id": "CH-923628",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 8,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 103,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [],
+        "image_checks": []
+      },
+      "seconds": 12.051810382999975,
+      "calls": [
+        {
+          "seconds": 12.051781760999802,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29409572917\", \"challan_id\": \"CH-923628\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 8, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 103, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        }
+      ],
+      "case_id": "HOL-13"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Receipt signature or seal absent"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29775714133",
+            "challan_id": "CH-991885",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 135,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 135,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29775714133",
+            "challan_id": "CH-991885",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": false,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": "10",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 135,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": false,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": false,
+            "sharpness": 5.0119072857202855,
+            "purple_fraction": 0.0,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 27.85682826500033,
+      "calls": [
+        {
+          "seconds": 12.155477678999887,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29775714133\", \"challan_id\": \"CH-991885\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 135, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 135, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.043998473000102,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29775714133\", \"challan_id\": \"CH-991885\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"135\", \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.657258182000078,
+          "images": 1,
+          "raw": "{\"received_mark\": false, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-14"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "receipt incomplete page coverage",
+        "receipt missing school_code",
+        "receipt missing challan_id",
+        "receipt unreadable row",
+        "receipt no readable books",
+        "Receipt mark unclear",
+        "Receipt mark verification unclear",
+        "school_code mismatch",
+        "challan_id mismatch",
+        "Book codes differ"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29179941095",
+            "challan_id": "CH-539805",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 66,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 6,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 66,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": null,
+            "challan_id": null,
+            "page_number": "1",
+            "page_count": "1",
+            "received_mark": null,
+            "mark_box": [
+              700,
+              650,
+              850,
+              750
+            ],
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": null,
+                "title": null,
+                "class": null,
+                "language": null,
+                "edition": null,
+                "qty": null,
+                "legibility": "partial_blur",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": []
+      },
+      "seconds": 28.199804276000577,
+      "calls": [
+        {
+          "seconds": 12.672956675000023,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29179941095\", \"challan_id\": \"CH-539805\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 66, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 6, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 66, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 11.732482829000219,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": null, \"challan_id\": null, \"page_number\": \"1\", \"page_count\": \"1\", \"received_mark\": null, \"mark_box\": [700, 650, 850, 750], \"declared_total\": null, \"line_items\": [{\"book_code\": null, \"title\": null, \"class\": null, \"language\": null, \"edition\": null, \"qty\": null, \"legibility\": \"partial_blur\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.794269543000155,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-15"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Quantity differs bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29242396750",
+            "challan_id": "CH-651138",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": "9",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 68,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29242396750",
+            "challan_id": "CH-651138",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": "9",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 6,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": []
+      },
+      "seconds": 27.17564812300043,
+      "calls": [
+        {
+          "seconds": 12.143132461999812,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29242396750\", \"challan_id\": \"CH-651138\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"68\", \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 11.772929662000024,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29242396750\", \"challan_id\": \"CH-651138\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"6\", \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.2594734800004517,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-16"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "receipt unreadable row",
+        "receipt no readable books",
+        "Book codes differ"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29606925721",
+            "challan_id": "CH-827533",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 8,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 83,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29606925721",
+            "challan_id": "CH-827533",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": "8",
+                "language": "English",
+                "edition": null,
+                "qty": null,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.120467179748898,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 27.78258148399982,
+      "calls": [
+        {
+          "seconds": 12.135274485000082,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29606925721\", \"challan_id\": \"CH-827533\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 8, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 83, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 11.828990218999934,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29606925721\", \"challan_id\": \"CH-827533\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"8\", \"language\": \"English\", \"edition\": null, \"qty\": null, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.8182317250002598,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-17"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Quantity differs bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29477250678",
+            "challan_id": "CH-139389",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 6,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 104,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29477250678",
+            "challan_id": "CH-139389",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 804,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 6,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 804,
+                "legibility": "clear",
+                "qty_box": [
+                  800,
+                  400,
+                  820,
+                  420
+                ]
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.326031371945893,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 29.03195766799945,
+      "calls": [
+        {
+          "seconds": 12.155990121000286,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29477250678\", \"challan_id\": \"CH-139389\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 6, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 104, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 13.08038854500046,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29477250678\", \"challan_id\": \"CH-139389\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 804, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 6, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 804, \"legibility\": \"clear\", \"qty_box\": [800, 400, 820, 420]}]}"
+        },
+        {
+          "seconds": 3.79548926499956,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-18"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Quantity differs bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29317078565",
+            "challan_id": "CH-386741",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": "10",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 121,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29317078565",
+            "challan_id": "CH-386741",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 109,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": "10",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 109,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 6.240459099744849,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 30.023980112000572,
+      "calls": [
+        {
+          "seconds": 12.077565006999976,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29317078565\", \"challan_id\": \"CH-386741\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"121\", \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 14.312550421999731,
+          "images": 1,
+          "raw": "```json\n{\n  \"document_type\": \"receipt\",\n  \"school_code\": \"SYN-29317078565\",\n  \"challan_id\": \"CH-386741\",\n  \"page_number\": 1,\n  \"page_count\": 1,\n  \"received_mark\": null,\n  \"mark_box\": null,\n  \"declared_total\": 109,\n  \"line_items\": [\n    {\n      \"book_code\": \"BK-01\",\n      \"title\": \"Mathematics\",\n      \"class\": \"10\",\n      \"language\": \"English\",\n      \"edition\": \"2026 Revised\",\n      \"qty\": 109,\n      \"legibility\": \"clear\",\n      \"qty_box\": null\n    }\n  ]\n}\n```"
+        },
+        {
+          "seconds": 3.6337579709997954,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-19"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "Missing or unrecognized document"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29143115615",
+            "challan_id": "CH-614524",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 70,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 9,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 70,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [],
+        "image_checks": []
+      },
+      "seconds": 12.13587923400064,
+      "calls": [
+        {
+          "seconds": 12.135859196000638,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29143115615\", \"challan_id\": \"CH-614524\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 70, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 9, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 70, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        }
+      ],
+      "case_id": "HOL-20"
+    }
+  ],
+  "verified": [
+    {
+      "route": "ACCEPT",
+      "reasons": [],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29232088358",
+            "challan_id": "CH-326866",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": "7",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 95,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29232088358",
+            "challan_id": "CH-326866",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 7,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 95,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 95,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 95,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.448626629354093,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ],
+        "answer": {
+          "school_code": "SYN-29232088358",
+          "challan_id": "CH-326866",
+          "line_items": [
+            {
+              "book_code": "BK-01",
+              "title": "Mathematics",
+              "class": 7,
+              "language": "English",
+              "edition": "2026 Revised",
+              "qty": 95,
+              "legibility": "clear",
+              "qty_box": null
+            }
+          ]
+        }
+      },
+      "seconds": 35.592343034999885,
+      "calls": [
+        {
+          "seconds": 12.059490019999885,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29232088358\", \"challan_id\": \"CH-326866\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"7\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 95, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.197758135000186,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29232088358\", \"challan_id\": \"CH-326866\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 7, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 95, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.77966213100035,
+          "images": 1,
+          "raw": "{\"qty\": 95, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.755542496000089,
+          "images": 1,
+          "raw": "{\"qty\": 95, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.799752157000057,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-01"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "Quantity verification failed"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29097491201",
+            "challan_id": "CH-815737",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 60,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 9,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 60,
+                "legibility": "clear",
+                "qty_box": [
+                  840,
+                  375,
+                  880,
+                  400
+                ]
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29097491201",
+            "challan_id": "CH-815737",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 60,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": "9",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 60,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": null,
+              "legibility": "partial_blur"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 60,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.229423923079309,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 34.242055386000175,
+      "calls": [
+        {
+          "seconds": 12.85917233400005,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29097491201\", \"challan_id\": \"CH-815737\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 60, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 9, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 60, \"legibility\": \"clear\", \"qty_box\": [840, 375, 880, 400]}]}"
+        },
+        {
+          "seconds": 12.206641923999996,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29097491201\", \"challan_id\": \"CH-815737\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 60, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 60, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 1.6656484800000726,
+          "images": 1,
+          "raw": "{\"qty\": null, \"legibility\": \"partial_blur\"}"
+        },
+        {
+          "seconds": 3.6586689719997594,
+          "images": 1,
+          "raw": "{\"qty\": 60, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.851742076999926,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-02"
+    },
+    {
+      "route": "ACCEPT",
+      "reasons": [],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29216023088",
+            "challan_id": "CH-286444",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 121,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29216023088",
+            "challan_id": "CH-286444",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 121,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 121,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 121,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 121,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.433562505757502,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ],
+        "answer": {
+          "school_code": "SYN-29216023088",
+          "challan_id": "CH-286444",
+          "line_items": [
+            {
+              "book_code": "BK-01",
+              "title": "Mathematics",
+              "class": 10,
+              "language": "English",
+              "edition": "2026 Revised",
+              "qty": 121,
+              "legibility": "clear",
+              "qty_box": null
+            }
+          ]
+        }
+      },
+      "seconds": 37.35116667600005,
+      "calls": [
+        {
+          "seconds": 14.151805034000063,
+          "images": 1,
+          "raw": "```json\n{\n  \"document_type\": \"dispatch\",\n  \"school_code\": \"SYN-29216023088\",\n  \"challan_id\": \"CH-286444\",\n  \"page_number\": 1,\n  \"page_count\": 1,\n  \"received_mark\": null,\n  \"mark_box\": null,\n  \"declared_total\": null,\n  \"line_items\": [\n    {\n      \"book_code\": \"BK-01\",\n      \"title\": \"Mathematics\",\n      \"class\": 10,\n      \"language\": \"English\",\n      \"edition\": \"2026 Revised\",\n      \"qty\": 121,\n      \"legibility\": \"clear\",\n      \"qty_box\": null\n    }\n  ]\n}\n```"
+        },
+        {
+          "seconds": 12.153981610999836,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29216023088\", \"challan_id\": \"CH-286444\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 121, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 121, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6439945130000524,
+          "images": 1,
+          "raw": "{\"qty\": 121, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6266003179998734,
+          "images": 1,
+          "raw": "{\"qty\": 121, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.774668159000157,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-03"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "receipt incomplete page coverage"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29315367267",
+            "challan_id": "CH-259394",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 103,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29315367267",
+            "challan_id": "CH-259394",
+            "page_number": "1",
+            "page_count": "1",
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": "10",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 103,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 103,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 103,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.280084993203696,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 35.09352363500011,
+      "calls": [
+        {
+          "seconds": 12.085867694999706,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29315367267\", \"challan_id\": \"CH-259394\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 103, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.097793245000048,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29315367267\", \"challan_id\": \"CH-259394\", \"page_number\": \"1\", \"page_count\": \"1\", \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"103\", \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6478187120001166,
+          "images": 1,
+          "raw": "{\"qty\": 103, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6409211739996863,
+          "images": 1,
+          "raw": "{\"qty\": 103, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6210058019996723,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-04"
+    },
+    {
+      "route": "ABSTAIN",
+      "state": "error",
+      "reasons": [
+        "ValueError: Expected JSON object"
+      ],
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29895675227",
+            "challan_id": "CH-449255",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 68,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 68,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29895675227",
+            "challan_id": "CH-449255",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": [
+              800,
+              650,
+              900,
+              750
+            ],
+            "declared_total": 56,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 56,
+                "legibility": "clear",
+                "qty_box": [
+                  850,
+                  400,
+                  950,
+                  450
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "seconds": 30.1350771919997,
+      "calls": [
+        {
+          "seconds": 12.200953307999953,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29895675227\", \"challan_id\": \"CH-449255\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 68, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 68, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 13.603345679000086,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29895675227\", \"challan_id\": \"CH-449255\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": [800, 650, 900, 750], \"declared_total\": 56, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 56, \"legibility\": \"clear\", \"qty_box\": [850, 400, 950, 450]}]}"
+        },
+        {
+          "seconds": 3.652627199000108,
+          "images": 1,
+          "raw": "{\"qty\": 68, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 0.678044527000111,
+          "images": 1,
+          "raw": "null"
+        }
+      ],
+      "case_id": "HOL-05"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Quantity differs bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29782038354",
+            "challan_id": "CH-846782",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": "8",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 140,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29782038354",
+            "challan_id": "CH-846782",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 128,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 8,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 128,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 140,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 128,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.2689559150745895,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 35.158718232999945,
+      "calls": [
+        {
+          "seconds": 12.064128381000046,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29782038354\", \"challan_id\": \"CH-846782\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"140\", \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.184012308000092,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29782038354\", \"challan_id\": \"CH-846782\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 128, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 8, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 128, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6311373779999485,
+          "images": 1,
+          "raw": "{\"qty\": 140, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6383744630002184,
+          "images": 1,
+          "raw": "{\"qty\": 128, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.640949197000282,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-06"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Quantity differs bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29717045153",
+            "challan_id": "CH-402374",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 103,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 7,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 103,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29717045153",
+            "challan_id": "CH-402374",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 7,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 118,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 103,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 118,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.3171531086463055,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 35.191765925000254,
+      "calls": [
+        {
+          "seconds": 12.133974079999916,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29717045153\", \"challan_id\": \"CH-402374\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 103, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 7, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 103, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.105883750999965,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29717045153\", \"challan_id\": \"CH-402374\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 7, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 118, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6620720599999004,
+          "images": 1,
+          "raw": "{\"qty\": 103, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.648351673000434,
+          "images": 1,
+          "raw": "{\"qty\": 118, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6413712570001735,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-07"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Attributes differ bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29003384848",
+            "challan_id": "CH-379932",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": "8",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 132,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29003384848",
+            "challan_id": "CH-379932",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 132,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": "11",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 132,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 132,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 132,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.362200735503537,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 35.505984506999994,
+      "calls": [
+        {
+          "seconds": 12.139348716999848,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29003384848\", \"challan_id\": \"CH-379932\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 132, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.299178264999682,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29003384848\", \"challan_id\": \"CH-379932\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 132, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"11\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 132, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6470462190000035,
+          "images": 1,
+          "raw": "{\"qty\": 132, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6423057479996714,
+          "images": 1,
+          "raw": "{\"qty\": 132, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.7779238690000057,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-08"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Attributes differ bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29432405985",
+            "challan_id": "CH-501784",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 79,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 9,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 79,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29432405985",
+            "challan_id": "CH-501784",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 79,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 9,
+                "language": "Hindi",
+                "edition": "2026 Revised",
+                "qty": 79,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 79,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 79,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.28310712019282,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 35.61380973300038,
+      "calls": [
+        {
+          "seconds": 12.412111071000254,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29432405985\", \"challan_id\": \"CH-501784\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 79, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 9, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 79, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.235266591000254,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29432405985\", \"challan_id\": \"CH-501784\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 79, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 9, \"language\": \"Hindi\", \"edition\": \"2026 Revised\", \"qty\": 79, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.692367022000326,
+          "images": 1,
+          "raw": "{\"qty\": 79, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.623278494999795,
+          "images": 1,
+          "raw": "{\"qty\": 79, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.650660438000159,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-09"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Attributes differ bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29015324217",
+            "challan_id": "CH-460683",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 9,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 115,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29015324217",
+            "challan_id": "CH-460683",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 9,
+                "language": "English",
+                "edition": "2023 Old",
+                "qty": 115,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 115,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 115,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.271325526803172,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 35.480890787000135,
+      "calls": [
+        {
+          "seconds": 12.151285377999557,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29015324217\", \"challan_id\": \"CH-460683\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 9, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 115, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.19275434500014,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29015324217\", \"challan_id\": \"CH-460683\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 9, \"language\": \"English\", \"edition\": \"2023 Old\", \"qty\": 115, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6902833660005854,
+          "images": 1,
+          "raw": "{\"qty\": 115, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6370600860000195,
+          "images": 1,
+          "raw": "{\"qty\": 115, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.8093843440001365,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-10"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "school_code mismatch"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29076327756",
+            "challan_id": "CH-649668",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 96,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 6,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 96,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29999999998",
+            "challan_id": "CH-649668",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 96,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 6,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 96,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 96,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 96,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.39318585603632,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 35.153017044999615,
+      "calls": [
+        {
+          "seconds": 12.118655364000006,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29076327756\", \"challan_id\": \"CH-649668\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 96, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 6, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 96, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.092268321999654,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29999999998\", \"challan_id\": \"CH-649668\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 96, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 6, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 96, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6349353409996183,
+          "images": 1,
+          "raw": "{\"qty\": 96, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6601052399992113,
+          "images": 1,
+          "raw": "{\"qty\": 96, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.646941001000414,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-11"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "receipt incomplete page coverage",
+        "challan_id mismatch"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29533493831",
+            "challan_id": "CH-607152",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 8,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 121,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29533493831",
+            "challan_id": "CH-999998",
+            "page_number": "1",
+            "page_count": "1",
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 121,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": "8",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 121,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 121,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 121,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.347384450753687,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 35.24513110999942,
+      "calls": [
+        {
+          "seconds": 12.06997261900051,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29533493831\", \"challan_id\": \"CH-607152\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 8, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 121, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.138447264000206,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29533493831\", \"challan_id\": \"CH-999998\", \"page_number\": \"1\", \"page_count\": \"1\", \"received_mark\": null, \"mark_box\": null, \"declared_total\": 121, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"121\", \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6147272360003626,
+          "images": 1,
+          "raw": "{\"qty\": 121, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6475933410001744,
+          "images": 1,
+          "raw": "{\"qty\": 121, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.7742688890002682,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-12"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "Missing or unrecognized document"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29409572917",
+            "challan_id": "CH-923628",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": "8",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 103,
+                "legibility": "clear",
+                "qty_box": [
+                  800,
+                  370,
+                  900,
+                  400
+                ]
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 103,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": []
+      },
+      "seconds": 14.397152739000376,
+      "calls": [
+        {
+          "seconds": 12.812479072000315,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29409572917\", \"challan_id\": \"CH-923628\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"8\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 103, \"legibility\": \"clear\", \"qty_box\": [800, 370, 900, 400]}]}"
+        },
+        {
+          "seconds": 1.5845978050001577,
+          "images": 1,
+          "raw": "{\"qty\": 103, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-13"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Receipt signature or seal absent"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29775714133",
+            "challan_id": "CH-991885",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 135,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 135,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29775714133",
+            "challan_id": "CH-991885",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": false,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": "10",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 135,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 135,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 135,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": false,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": false,
+            "sharpness": 5.0119072857202855,
+            "purple_fraction": 0.0,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 35.08245802100009,
+      "calls": [
+        {
+          "seconds": 12.073263088000203,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29775714133\", \"challan_id\": \"CH-991885\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 135, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 135, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.068706822999957,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29775714133\", \"challan_id\": \"CH-991885\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"10\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 135, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6547693709999294,
+          "images": 1,
+          "raw": "{\"qty\": 135, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6400819509999565,
+          "images": 1,
+          "raw": "{\"qty\": 135, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6455171919997156,
+          "images": 1,
+          "raw": "{\"received_mark\": false, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-14"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "receipt missing school_code",
+        "receipt missing challan_id",
+        "receipt unreadable row",
+        "receipt no readable books",
+        "Receipt mark unclear",
+        "Quantity verification failed",
+        "Receipt mark verification unclear",
+        "school_code mismatch",
+        "challan_id mismatch",
+        "Book codes differ"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29179941095",
+            "challan_id": "CH-539805",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 66,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 6,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 66,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": null,
+            "challan_id": null,
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": [
+              0,
+              0,
+              1000,
+              1000
+            ],
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": null,
+                "title": null,
+                "class": null,
+                "language": null,
+                "edition": null,
+                "qty": null,
+                "legibility": "obscured",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 66,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": null,
+              "legibility": "obscured"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "obscured"
+            }
+          }
+        ],
+        "image_checks": []
+      },
+      "seconds": 34.97483214500062,
+      "calls": [
+        {
+          "seconds": 12.342932778999966,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29179941095\", \"challan_id\": \"CH-539805\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": 66, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 6, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 66, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 11.536601308000172,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": null, \"challan_id\": null, \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": [0, 0, 1000, 1000], \"declared_total\": null, \"line_items\": [{\"book_code\": null, \"title\": null, \"class\": null, \"language\": null, \"edition\": null, \"qty\": null, \"legibility\": \"obscured\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.6261234820003665,
+          "images": 1,
+          "raw": "{\"qty\": 66, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6939457160005986,
+          "images": 1,
+          "raw": "{\"qty\": null, \"legibility\": \"obscured\"}"
+        },
+        {
+          "seconds": 3.7751090749998184,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"obscured\"}"
+        }
+      ],
+      "case_id": "HOL-15"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "Quantity verification failed",
+        "Quantity differs bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29242396750",
+            "challan_id": "CH-651138",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 9,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 68,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29242396750",
+            "challan_id": "CH-651138",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Science",
+                "class": 9,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 6,
+                "legibility": "clear",
+                "qty_box": [
+                  965,
+                  377,
+                  1000,
+                  400
+                ]
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 68,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 6,
+              "legibility": "partial_blur"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": []
+      },
+      "seconds": 33.276090987000316,
+      "calls": [
+        {
+          "seconds": 12.130713756999285,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29242396750\", \"challan_id\": \"CH-651138\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 9, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 68, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.49750996000057,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29242396750\", \"challan_id\": \"CH-651138\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Science\", \"class\": 9, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 6, \"legibility\": \"clear\", \"qty_box\": [965, 377, 1000, 400]}]}"
+        },
+        {
+          "seconds": 3.686398963999636,
+          "images": 1,
+          "raw": "{\"qty\": 68, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 1.727310194999518,
+          "images": 1,
+          "raw": "{\"qty\": 6, \"legibility\": \"partial_blur\"}"
+        },
+        {
+          "seconds": 3.23399543800042,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-16"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "receipt unreadable row",
+        "receipt no readable books",
+        "Quantity verification failed",
+        "Book codes differ"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29606925721",
+            "challan_id": "CH-827533",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 8,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 83,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29606925721",
+            "challan_id": "CH-827533",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 8,
+                "language": "English",
+                "edition": null,
+                "qty": null,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 83,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": null,
+              "legibility": "handwritten_unverified"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "clear"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.120467179748898,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 35.02183019199947,
+      "calls": [
+        {
+          "seconds": 12.207506835999993,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29606925721\", \"challan_id\": \"CH-827533\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 8, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 83, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 11.809188023999923,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29606925721\", \"challan_id\": \"CH-827533\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 8, \"language\": \"English\", \"edition\": null, \"qty\": null, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 3.623862363999251,
+          "images": 1,
+          "raw": "{\"qty\": 83, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.766071555999588,
+          "images": 1,
+          "raw": "{\"qty\": null, \"legibility\": \"handwritten_unverified\"}"
+        },
+        {
+          "seconds": 3.615094446000512,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"clear\"}"
+        }
+      ],
+      "case_id": "HOL-17"
+    },
+    {
+      "route": "ABSTAIN",
+      "reasons": [
+        "receipt incomplete page coverage",
+        "Quantity verification failed",
+        "Quantity differs bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29477250678",
+            "challan_id": "CH-139389",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 6,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 104,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29477250678",
+            "challan_id": "CH-139389",
+            "page_number": "1",
+            "page_count": "1",
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 804,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": "6",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 804,
+                "legibility": "clear",
+                "qty_box": [
+                  830,
+                  390,
+                  870,
+                  410
+                ]
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 104,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 804,
+              "legibility": "partial_blur"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 5.326031371945893,
+            "purple_fraction": 0.13698863636363637,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 34.08278828300081,
+      "calls": [
+        {
+          "seconds": 12.106276122999589,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29477250678\", \"challan_id\": \"CH-139389\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 6, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 104, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 12.855229249999866,
+          "images": 1,
+          "raw": "{\"document_type\": \"receipt\", \"school_code\": \"SYN-29477250678\", \"challan_id\": \"CH-139389\", \"page_number\": \"1\", \"page_count\": \"1\", \"received_mark\": null, \"mark_box\": null, \"declared_total\": 804, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": \"6\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 804, \"legibility\": \"clear\", \"qty_box\": [830, 390, 870, 410]}]}"
+        },
+        {
+          "seconds": 3.6065698419997716,
+          "images": 1,
+          "raw": "{\"qty\": 104, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 1.7363139210001464,
+          "images": 1,
+          "raw": "{\"qty\": 804, \"legibility\": \"partial_blur\"}"
+        },
+        {
+          "seconds": 3.7782189979998293,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-18"
+    },
+    {
+      "route": "SEND_FOR_REVIEW",
+      "reasons": [
+        "Quantity differs bk-01"
+      ],
+      "state": "complete",
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29317078565",
+            "challan_id": "CH-386741",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": null,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 121,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          },
+          {
+            "document_type": "receipt",
+            "school_code": "SYN-29317078565",
+            "challan_id": "CH-386741",
+            "page_number": 1,
+            "page_count": 1,
+            "received_mark": true,
+            "mark_box": null,
+            "declared_total": 109,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "Mathematics",
+                "class": 10,
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 109,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ],
+        "verification": [
+          {
+            "page": 1,
+            "field": "qty",
+            "answer": {
+              "qty": 121,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "qty",
+            "answer": {
+              "qty": 109,
+              "legibility": "clear"
+            }
+          },
+          {
+            "page": 2,
+            "field": "mark",
+            "answer": {
+              "received_mark": true,
+              "legibility": "partial_blur"
+            }
+          }
+        ],
+        "image_checks": [
+          {
+            "received_mark": true,
+            "sharpness": 6.240459099744849,
+            "purple_fraction": 0.136875,
+            "scope": "synthetic_template"
+          }
+        ]
+      },
+      "seconds": 37.23547462900024,
+      "calls": [
+        {
+          "seconds": 11.977965654999934,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29317078565\", \"challan_id\": \"CH-386741\", \"page_number\": 1, \"page_count\": 1, \"received_mark\": null, \"mark_box\": null, \"declared_total\": null, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"Mathematics\", \"class\": 10, \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": 121, \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 14.217145635000634,
+          "images": 1,
+          "raw": "```json\n{\n  \"document_type\": \"receipt\",\n  \"school_code\": \"SYN-29317078565\",\n  \"challan_id\": \"CH-386741\",\n  \"page_number\": 1,\n  \"page_count\": 1,\n  \"received_mark\": null,\n  \"mark_box\": null,\n  \"declared_total\": 109,\n  \"line_items\": [\n    {\n      \"book_code\": \"BK-01\",\n      \"title\": \"Mathematics\",\n      \"class\": 10,\n      \"language\": \"English\",\n      \"edition\": \"2026 Revised\",\n      \"qty\": 109,\n      \"legibility\": \"clear\",\n      \"qty_box\": null\n    }\n  ]\n}\n```"
+        },
+        {
+          "seconds": 3.6305495609994978,
+          "images": 1,
+          "raw": "{\"qty\": 121, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.6411822230002144,
+          "images": 1,
+          "raw": "{\"qty\": 109, \"legibility\": \"clear\"}"
+        },
+        {
+          "seconds": 3.7684957069996017,
+          "images": 1,
+          "raw": "{\"received_mark\": true, \"legibility\": \"partial_blur\"}"
+        }
+      ],
+      "case_id": "HOL-19"
+    },
+    {
+      "route": "ABSTAIN",
+      "state": "error",
+      "reasons": [
+        "ValueError: Expected JSON object"
+      ],
+      "evidence": {
+        "pages": [
+          {
+            "document_type": "dispatch",
+            "school_code": "SYN-29143115615",
+            "challan_id": "CH-614524",
+            "page_number": "1",
+            "page_count": "1",
+            "received_mark": null,
+            "mark_box": null,
+            "declared_total": 70,
+            "line_items": [
+              {
+                "book_code": "BK-01",
+                "title": "English",
+                "class": "9",
+                "language": "English",
+                "edition": "2026 Revised",
+                "qty": 70,
+                "legibility": "clear",
+                "qty_box": null
+              }
+            ]
+          }
+        ]
+      },
+      "seconds": 14.962847521000185,
+      "calls": [
+        {
+          "seconds": 12.212740682000003,
+          "images": 1,
+          "raw": "{\"document_type\": \"dispatch\", \"school_code\": \"SYN-29143115615\", \"challan_id\": \"CH-614524\", \"page_number\": \"1\", \"page_count\": \"1\", \"received_mark\": null, \"mark_box\": null, \"declared_total\": 70, \"line_items\": [{\"book_code\": \"BK-01\", \"title\": \"English\", \"class\": \"9\", \"language\": \"English\", \"edition\": \"2026 Revised\", \"qty\": \"70\", \"legibility\": \"clear\", \"qty_box\": null}]}"
+        },
+        {
+          "seconds": 2.750076135999734,
+          "images": 1,
+          "raw": "70"
+        }
+      ],
+      "case_id": "HOL-20"
+    }
+  ]
+}
