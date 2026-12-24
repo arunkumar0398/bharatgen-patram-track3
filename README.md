@@ -8,6 +8,9 @@ Selective verification of government-school textbook dispatches and receipts usi
 
 [Kaggle Version 6](https://www.kaggle.com/code/rudra4shiva/bharatgen-patram-1-5-textbook-reconciliation?scriptVersionId=387406905) contains the fresh GPU run and Patram_Track3_Fresh_Evidence.zip. The notebook is public. The raw predictions, normalized answers, environment, metrics and SHA-256 provenance from that archive are committed in [evidence/v6](evidence/v6/). The CSV summaries reflect the rescored metrics.
 
+
+**Clean reproduction:** The Kaggle notebook has private attached inputs. To reproduce independently, use this repository’s synthetic `data/` and run `python src/run_all.py --download-model` after installing requirements and configuring model access. The runner restores CORD-v2 separately under its applicable terms.
+
 | Method | Accepted / 20 | Correct / accepted | Silent errors / 20 | Routing accuracy |
 |---|---:|---:|---:|---:|
 | Original single | 18 | 4/18 | 14 | 20% |
