@@ -28,6 +28,7 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument("--model-dir",type=Path,required=True)
     p.add_argument("--prepare-only",action="store_true")
+    p.add_argument("--output",type=Path,default=ROOT/"results"/"cord")
     args=p.parse_args()
     manifest=json.loads((ROOT/"model_manifest.json").read_text())
     folder=ROOT/"assets"/"cord"; folder.mkdir(parents=True,exist_ok=True)
@@ -70,7 +71,7 @@ def main():
         except Exception as e:
             result.update(state="error",error=str(e))
         predictions.append(result)
-    out=ROOT/"results"/"cord"; out.mkdir(parents=True,exist_ok=True)
+    out=args.output; out.mkdir(parents=True,exist_ok=True)
     dump(out/"predictions.json",predictions)
     dump(out/"calls.json",backend.calls)
     labels=json.loads(labels_path.read_text())
