@@ -1,0 +1,1139 @@
+{
+  "single_original": [
+    {
+      "case_id": "HOL-01",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29232088358",
+        "challan_id": "CH-326866",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "7",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 95
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-02",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29097491201",
+        "challan_id": "CH-815737",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "9",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 60
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-03",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29216023088",
+        "challan_id": "CH-286444",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 121
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-04",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29315367267",
+        "challan_id": "CH-259394",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 103
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-05",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29895675227",
+        "challan_id": "CH-449255",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 68
+          },
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 56
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-06",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29782038354",
+        "challan_id": "CH-846782",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "8",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 140
+          },
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "8",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 128
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-07",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29717045153",
+        "challan_id": "CH-402374",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": "7",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 103
+          },
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": "7",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 118
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-08",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29003384848",
+        "challan_id": "CH-379932",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "8",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 132
+          },
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "11",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 132
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-09",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29432405985",
+        "challan_id": "CH-501784",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "9",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 79
+          },
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "9",
+            "language": "Hindi",
+            "edition": "2026 Revised",
+            "qty": 79
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-10",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29015324217",
+        "challan_id": "CH-460683",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "9",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 115
+          },
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "9",
+            "language": "English",
+            "edition": "2023 Old",
+            "qty": 115
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-11",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29076327756",
+        "challan_id": "CH-649668",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": "6",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 96
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-12",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29533493831",
+        "challan_id": "CH-999998",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "8",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 121
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-13",
+      "route": "ABSTAIN",
+      "state": "error",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-14",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29775714133",
+        "challan_id": "CH-991885",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 135
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-15",
+      "route": "ABSTAIN",
+      "state": "error",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-16",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29242396750",
+        "challan_id": "CH-651138",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": "9",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 68
+          },
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": "9",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 6
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-17",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29606925721",
+        "challan_id": "CH-827533",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "8",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 83
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-18",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29477250678",
+        "challan_id": "CH-139389",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "6",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 104
+          },
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "6",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 80
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-19",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29317078565",
+        "challan_id": "CH-386741",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 121
+          },
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 109
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-20",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29143115615",
+        "challan_id": "CH-614524",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "9",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 70
+          }
+        ]
+      }
+    }
+  ],
+  "single_strong": [
+    {
+      "case_id": "HOL-01",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29232088358",
+        "challan_id": "CH-326866",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "7",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 95
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-02",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29097491201",
+        "challan_id": "CH-815737",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "9",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 60
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-03",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29216023088",
+        "challan_id": "CH-286444",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 121
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-04",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29315367267",
+        "challan_id": "CH-259394",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 103
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-05",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29895675227",
+        "challan_id": "CH-449255",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 56
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-06",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29782038354",
+        "challan_id": "CH-846782",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "8",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 128
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-07",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29717045153",
+        "challan_id": "CH-402374",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": "7",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 118
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-08",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29003384848",
+        "challan_id": "CH-379932",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "11",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 132
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-09",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29432405985",
+        "challan_id": "CH-501784",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "9",
+            "language": "Hindi",
+            "edition": "2026 Revised",
+            "qty": 79
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-10",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29015324217",
+        "challan_id": "CH-460683",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "9",
+            "language": "English",
+            "edition": "2023 Old",
+            "qty": 115
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-11",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29076327756",
+        "challan_id": "CH-649668",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": "6",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 96
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-12",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29533493831",
+        "challan_id": "CH-999998",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "8",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 121
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-13",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29409572917",
+        "challan_id": "CH-923628",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "8",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 103
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-14",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29775714133",
+        "challan_id": "CH-991885",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 135
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-15",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29179941095",
+        "challan_id": "CH-539805",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "6",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 66
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-16",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29242396750",
+        "challan_id": "CH-651138",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": "9",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 68
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-17",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29606925721",
+        "challan_id": "CH-827533",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "8",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 83
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-18",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29477250678",
+        "challan_id": "CH-139389",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "6",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 804
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-19",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29317078565",
+        "challan_id": "CH-386741",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": "10",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 109
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-20",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "route": "ACCEPT",
+        "school_code": "SYN-29143115615",
+        "challan_id": "CH-614524",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": "9",
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 70
+          }
+        ]
+      }
+    }
+  ],
+  "structured": [
+    {
+      "case_id": "HOL-01",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-02",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "school_code": "SYN-29097491201",
+        "challan_id": "CH-815737",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "English",
+            "class": 9,
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 60,
+            "legibility": "clear",
+            "qty_box": null
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-03",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "school_code": "SYN-29216023088",
+        "challan_id": "CH-286444",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Mathematics",
+            "class": 10,
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 121,
+            "legibility": "clear",
+            "qty_box": null
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-04",
+      "route": "ACCEPT",
+      "state": "complete",
+      "answer": {
+        "school_code": "SYN-29315367267",
+        "challan_id": "CH-259394",
+        "line_items": [
+          {
+            "book_code": "BK-01",
+            "title": "Science",
+            "class": 10,
+            "language": "English",
+            "edition": "2026 Revised",
+            "qty": 103,
+            "legibility": "clear",
+            "qty_box": null
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "HOL-05",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-06",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-07",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-08",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-09",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-10",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-11",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-12",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-13",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-14",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-15",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-16",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-17",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-18",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-19",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-20",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    }
+  ],
+  "verified": [
+    {
+      "case_id": "HOL-01",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-02",
+      "route": "ABSTAIN",
+      "state": "error",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-03",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-04",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-05",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-06",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-07",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-08",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-09",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-10",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-11",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-12",
+      "route": "ABSTAIN",
+      "state": "error",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-13",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-14",
+      "route": "SEND_FOR_REVIEW",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-15",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-16",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-17",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-18",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-19",
+      "route": "ABSTAIN",
+      "state": "complete",
+      "answer": null
+    },
+    {
+      "case_id": "HOL-20",
+      "route": "ABSTAIN",
+      "state": "error",
+      "answer": null
+    }
+  ]
+}

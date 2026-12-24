@@ -1,0 +1,18 @@
+{
+  "single": {
+    "eligible": 29,
+    "excluded_missing_gold": 1,
+    "accepted": 28,
+    "coverage": 0.9655172413793104,
+    "accuracy_on_accepted": 0.9642857142857143,
+    "wrong_accepted": 1
+  },
+  "verified": {
+    "eligible": 29,
+    "excluded_missing_gold": 1,
+    "accepted": 12,
+    "coverage": 0.41379310344827586,
+    "accuracy_on_accepted": 1.0,
+    "wrong_accepted": 0
+  }
+}

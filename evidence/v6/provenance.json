@@ -1,0 +1,13 @@
+{
+  "kaggle_handle": "rudra4shiva/bharatgen-patram-1-5-textbook-reconciliation/versions/6",
+  "archive": "Patram_Track3_Fresh_Evidence.zip",
+  "archive_sha256": "04160c318d4e08b1079ab16f5762d95fcc6b88fe71d7e577acff85ad583ad19f",
+  "files_sha256": {
+    "predictions.json": "22dbfdb4b8e827612e6bb7ce113b3a1ad396f4eca5333fc3b15dbb07f97d7f8f",
+    "environment.json": "7a4f321162fd509e3e9f8407b6051a422d1533c45f216083b32331b12663a741",
+    "metrics.json": "d47345d6a2f48d533639aa4d98e536c2847c209f0bde67e03efa89db1e1377c9",
+    "normalized_answers.json": "b0366b455bd6949760a553418b40d79bf6a2eefb1fb6db53ec97c57614bd3850",
+    "cord_metrics.json": "af06553b972287870bc42f59a5fb420447fa8f9b4afe7bc4915c709b18a50200",
+    "cord_predictions.json": "c4d21ca5d7b59055e61d3985dc3850fd1cf010b851a56632396f07a272978a32"
+  }
+}
