@@ -2,9 +2,11 @@
 
 Selective verification of government-school textbook dispatches and receipts using Patram 1.5. The system extracts document fields, checks them deterministically, and routes to accept, review or abstain.
 
+[Two-page write-up](docs/Patram_Track3_Writeup_v6.pdf) · [Demo script](docs/Patram_Track3_Demo_Script_v6.md)
+
 ## Fresh evaluation
 
-[Kaggle Version 6](https://www.kaggle.com/code/rudra4shiva/bharatgen-patram-1-5-textbook-reconciliation?scriptVersionId=387406905) contains the fresh GPU run and Patram_Track3_Fresh_Evidence.zip. The notebook is currently private; access is required. The CSVs in evidence/v6 transcribe its rescored metrics. The fresh raw predictions archive still needs to be added to this repository before public submission.
+[Kaggle Version 6](https://www.kaggle.com/code/rudra4shiva/bharatgen-patram-1-5-textbook-reconciliation?scriptVersionId=387406905) contains the fresh GPU run and Patram_Track3_Fresh_Evidence.zip. The notebook is public. The CSVs in evidence/v6 transcribe its rescored metrics. The fresh raw predictions archive still needs to be added to this repository before public submission.
 
 | Method | Accepted / 20 | Correct / accepted | Silent errors / 20 | Routing accuracy |
 |---|---:|---:|---:|---:|
@@ -13,7 +15,7 @@ Selective verification of government-school textbook dispatches and receipts usi
 | Structured | 3 | 3/3 | 0 | 80% |
 | Verified | 0 | N/A | 0 | 55% |
 
-Verified has zero coverage and undefined selective accuracy. Structured has 15% coverage. Failed calls abstain. Results are from a small synthetic holdout and do not establish general safety. CORD-v2 totals on 29 eligible receipts gave single 27/28 correct accepted and verified 12/12.
+**Structured is the recommended textbook operating point.** It accepted 3 of 20 cases, all correct, with 80% routing accuracy. Verified is a stricter ablation with zero coverage, undefined selective accuracy and 55% routing accuracy. It accepted 12 of 29 CORD totals, all correct. Failed calls abstain. Results are from a small synthetic holdout and do not establish general safety. CORD-v2 totals on 29 eligible receipts gave single 27/28 correct accepted and verified 12/12.
 
 ## Repository contents
 
@@ -24,6 +26,17 @@ Verified has zero coverage and undefined selective accuracy. Structured has 15% 
 - ATTRIBUTION.md records model and benchmark sources.
 
 ## Reproduce
+
+Run the full evaluation with one command after installing dependencies and obtaining model access.
+
+    python -m pip install -r requirements.txt
+    python src/run_all.py --download-model
+
+For an existing model, use `python src/run_all.py --model-dir assets/model`. For CPU-only rescoring, use `python src/run_all.py --rescore-only PATH_TO_PREDICTIONS.json`. The runner writes to results/reproduction by default.
+
+The versioned scripts in src/ are retained for frozen manifest compatibility. The runner selects evaluate_v3 and cord_eval_v2. Historical scripts and results remain available for audit.
+
+## Reproduction details
 
 Use a compatible CUDA GPU and Python environment. Review the pinned model's access terms and remote code before running. Install requirements with `python -m pip install -r requirements.txt`. Set a read-only HF_TOKEN in your environment or Kaggle Secrets. Never commit credentials.
 
