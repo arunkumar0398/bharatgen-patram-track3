@@ -18,7 +18,22 @@ Selective verification of government-school textbook dispatches and receipts usi
 | Structured | 3 | 3/3 | 0 | 80% |
 | Verified | 0 | N/A | 0 | 55% |
 
-**Structured is the recommended textbook operating point.** It accepted 3 of 20 cases, all correct, with 80% routing accuracy. Verified is a stricter ablation with zero coverage, undefined selective accuracy and 55% routing accuracy. It accepted 12 of 29 CORD totals, all correct. Failed calls abstain. Results are from a small synthetic holdout and do not establish general safety. CORD-v2 totals on 29 eligible receipts gave single 27/28 correct accepted and verified 12/12.
+**Structured is the recommended textbook operating point.** Of 20 synthetic holdout cases, only 4 were eligible for automatic acceptance and 16 were not. The following values are derived from the same [Version 6 metrics](evidence/v6/metrics.json), not a new inference run.
+
+| Metric | Structured | Verified |
+|---|---:|---:|
+| Unsafe cases not accepted | 16/16 | 16/16 |
+| Clean cases correctly accepted | 3/4 | 0/4 |
+| Clean-case recall (correctly accepted / eligible clean) | 75% | 0% |
+| Overall acceptance coverage | 3/20 (15%) | 0/20 (0%) |
+| Silent errors / all cases | 0/20 | 0/20 |
+| Routing accuracy | 80% | 55% |
+| Failed inference cases | 0 | 3 |
+| Model calls | 56 | 91 |
+
+Verified is a stricter ablation with zero textbook acceptance coverage and undefined textbook selective accuracy. Failed calls abstain. The CORD-v2 benchmark measures receipt-total extraction only: single got 27/28 accepted totals correct and verified got 12/12, with 29 eligible receipts. Those results do not establish textbook-reconciliation generalization. Zero observed silent errors on a small synthetic holdout do not establish general safety.
+
+[Eval-driven development methodology and limitations](docs/EVAL_DRIVEN_DEVELOPMENT.md) explains the historical experiments, metric definitions, frozen inputs, post-evaluation scoring correction, and CPU regression verification.
 
 ## Repository contents
 
