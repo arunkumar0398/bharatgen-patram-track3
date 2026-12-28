@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PINNED = {
+    "normalized_answers.json": "b0366b455bd6949760a553418b40d79bf6a2eefb1fb6db53ec97c57614bd3850",
     "predictions.json": "22dbfdb4b8e827612e6bb7ce113b3a1ad396f4eca5333fc3b15dbb07f97d7f8f",
     "metrics.json": "d47345d6a2f48d533639aa4d98e536c2847c209f0bde67e03efa89db1e1377c9",
 }
