@@ -4,6 +4,12 @@ Selective verification of government-school textbook dispatches and receipts usi
 
 [Two-page write-up](docs/Patram_Track3_Writeup_v6.pdf) · [Demo script](docs/Patram_Track3_Demo_Script_v6.md)
 
+## Offline evidence explorer
+
+With Python 3.12, run `python -m pip install Pillow==11.3.0 numpy==2.2.6` and then `python src/explore.py`. Open `results/explorer.html` locally. The builder verifies the evidence before embedding the images and recorded outputs. No server, GPU or credentials are required.
+
+Compare V6 and V7 summaries separately. Browse all 60 V7 cases, inspect both methods and their raw calls, filter by layout or failure type, and export the complete audit CSV. Start with **Clean false alarms** to examine the 13 missed clean cases.
+
 ## Fresh evaluation
 
 [Kaggle Version 6](https://www.kaggle.com/code/rudra4shiva/bharatgen-patram-1-5-textbook-reconciliation?scriptVersionId=387406905) contains the fresh GPU run and Patram_Track3_Fresh_Evidence.zip. The notebook is public. The raw predictions, normalized answers, environment, metrics and SHA-256 provenance from that archive are committed in [evidence/v6](evidence/v6/). The CSV summaries reflect the rescored metrics.

@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patram · Textbook reconciliation</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#183439;font:15px/1.5 system-ui}
+main{max-width:1380px;margin:auto;padding:3vw}header{background:#13363a;color:white;padding:24px 3vw}
+h1{font-size:clamp(23px,3vw,34px);margin:5px 0}small{letter-spacing:1px;color:#98e1ce}
+section,article{padding:16px;border:1px solid #d6dfdc;border-radius:12px;background:white;margin:10px 0;min-width:0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}h2,h3{margin:0 0 8px;font-size:18px}
+nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0}
+button,select,a{font:inherit;color:inherit;border:1px solid #acc0bc;background:white;padding:9px;border-radius:7px;cursor:pointer;max-width:100%}
+a{background:#126452;color:white;text-decoration:none}button:disabled{opacity:.4;cursor:default}
+img{width:100%;cursor:zoom-in}dialog{width:96vw;border:none}dialog img{width:auto;max-width:none;cursor:zoom-out}
+summary{cursor:pointer;color:#126452;font-weight:600}pre,code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+strong{color:#09634e}.bad{color:#a23616}p{margin:7px 0}details{margin:10px 0}
+@media(max-width:760px){.grid{grid-template-columns:1fr;gap:0}article{padding:10px}}
+</style>
+<header><small>PATRAM 1.5　 /　 TRACK 3</small><h1>Textbook reconciliation</h1>Recorded GPU outputs · Synthetic documents · Offline audit</header>
+<main>
+<div class="grid" id="summary"></div>
+<details><summary>V7 capture hashes and limitations</summary><pre id="hash"></pre>
+The archive lacks per-call prompt text and pixel hashes. Replay establishes policy consistency. Both cohorts use generator labels and different document mixes. Zero observed errors cannot establish production safety.</details>
+<nav><select id="filter" aria-label="Case group"></select><select id="layout" aria-label="Layout"></select>
+<select id="pick" aria-label="Case"></select><button id="prev">Previous</button><button id="next">Next</button>
+<a id="download" download="case_audit.csv">Export all 120 decisions ↓</a></nav>
+<div id="view" aria-live="polite"></div>
+<dialog id="zoom"><button id="closeZoom">Close</button><br><img alt="Enlarged document" id="large"></dialog>
+</main>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id)
+function add(parent,tag,text){
+ const el=document.createElement(tag);el.textContent=text;parent.append(el);return el
+}
+for(const [key,title] of [['v6','V6 · Historical holdout'],['v7','V7 · Prospective evaluation']]){
+ const panel=add($('summary'),'section',''),m=data[key].structured
+ add(panel,'h2',title)
+ add(panel,'strong','Structured · '+m.silent_errors+'/'+m.total+' silent errors')
+ add(panel,'p',(m.accepted-m.silent_errors)+'/'+m.clean_cases+' clean cases accepted correctly · '+(100*m.routing_accuracy).toFixed(1)+'% routing accuracy')
+ add(panel,'p','Strong single · '+data[key].single_strong.silent_errors+'/'+m.total+' silent errors')
+}
+$('hash').textContent=JSON.stringify(data.provenance,null,2)
+$('download').href=URL.createObjectURL(new Blob([data.csv],{type:'text/csv'}))
+const groups={'All V7 cases':()=>true,'Clean false alarms':c=>+c.structured.false_alarm,
+'Prompt injections':c=>c.scenario.includes('injection'),'Baseline silent errors':c=>+c.single_strong.silent_error,
+'Inference failures':c=>c.single_strong.state==='error','Structured accepts':c=>c.structured.actual_route==='ACCEPT'}
+for(const g of Object.keys(groups))$('filter').add(new Option(g,g))
+$('layout').add(new Option('All layouts',''))
+for(const l of [...new Set(data.cases.map(c=>c.layout))].sort())$('layout').add(new Option('Layout '+l,l))
+let rows=[]
+function refresh(){
+ rows=data.cases.filter(c=>groups[$('filter').value](c)&&(!$('layout').value||c.layout===$('layout').value))
+ $('pick').replaceChildren()
+ rows.forEach((c,i)=>$('pick').add(new Option((i+1)+'/'+rows.length+' · '+c.id,i)))
+ render()
+}
+function render(){
+ const i=$('pick').selectedIndex,c=rows[i],v=$('view')
+ v.replaceChildren();$('prev').disabled=i<=0;$('next').disabled=i>=rows.length-1
+ if(!c){add(v,'p','No cases match these filters.');return}
+ add(v,'h2',c.scenario.replaceAll('_',' ')+' · Layout '+c.layout+' · Expected '+c.gold)
+ const pictures=add(v,'div','');pictures.className='grid'
+ for(const name of ['dispatch.png','receipt.png']){
+  const p=add(pictures,'article','');add(p,'h3',name.split('.')[0].toUpperCase())
+  if(!c.images[name]){add(p,'p','Page absent from this case');continue}
+  const [digest,bytes]=c.images[name],im=add(p,'img','')
+  im.src='data:image/png;base64,'+bytes;im.alt=name+' '+c.id
+  const open=()=>{$('large').src=im.src;$('zoom').showModal()}
+  im.onclick=open;add(p,'button','Enlarge').onclick=open
+  const d=add(p,'details','');add(d,'summary','Image SHA-256');add(d,'code',digest)
+ }
+ const panels=add(v,'div','');panels.className='grid'
+ for(const [key,title] of [['single_strong','Strong single'],['structured','Structured']]){
+  const r=c[key],p=add(panels,'article','')
+  add(p,'h3',title+' · '+r.actual_route)
+  const status=r.state==='error'?'Inference failed':+r.silent_error?'Silent error':+r.false_alarm?'Clean false alarm':+r.correct_accept?'Correct acceptance':r.actual_route===c.gold?'Correct route':'Blocked · route differs'
+  add(p,'strong',status).className=+r.silent_error||+r.false_alarm||r.state==='error'?'bad':''
+  add(p,'p',r.model_calls+' calls · '+Number(r.seconds).toFixed(2)+' s')
+  add(p,'p',r.trace.reasons.filter(Boolean).join(' · ')||'No reason recorded')
+  const d=add(p,'details','');add(d,'summary','Recorded evidence and raw calls');add(d,'pre',JSON.stringify(r.trace,null,2))
+ }
+}
+$('closeZoom').onclick=$('large').onclick=()=>$('zoom').close()
+$('filter').onchange=$('layout').onchange=refresh;$('pick').onchange=render
+$('prev').onclick=()=>{$('pick').selectedIndex--;render()}
+$('next').onclick=()=>{$('pick').selectedIndex++;render()}
+refresh()
+</script></html>
