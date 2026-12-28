@@ -51,3 +51,5 @@ jobs:
           python src/evidence_report.py results/audit_v6/decisions.json
       - name: Verify and replay prospective GPU evidence
         run: python src/verify_v7.py
+      - name: Replay recorded GPU calls and independently check V7 evidence
+        run: python src/verify_all_evidence.py

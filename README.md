@@ -82,3 +82,7 @@ A fresh GPU capture of 60 new synthetic cases (24 clean, 36 unsafe) is preserved
 Structured met the two pre-registered safety targets and missed both utility targets (20/24 clean acceptance and 80% routing accuracy). It accepted 11/60 and all 11 were correct. Mark-related false alarms concentrated in layouts 1 and 3. No policy was changed. The two cohorts are synthetic and differ in layout and label mix, so zero observed errors do not establish real-world safety.
 
 CPU-only verification: `python src/verify_v7.py` after installing Pillow and NumPy. See the [frozen protocol](protocols/v7_protocol.md) and [V6 case-level audit](docs/audit-v6/README.md). The original two-page write-up remains the V6 submission document.
+
+### Independent V7 raw-response replay
+
+After the GPU capture, an additive CPU audit re-executes the frozen policy from all 225 recorded model responses on the archived inputs, reproducing all 120 method-case decisions (including the recorded parse failure). An independent scorer verifies the published metrics and case ledger. Run `python src/verify_all_evidence.py`; see [integrity scope and limitations](docs/EVIDENCE_INTEGRITY.md) and [derived audit reports](results/audit_v7/). This is cached-response replay, not fresh model inference or independent capture authentication.
