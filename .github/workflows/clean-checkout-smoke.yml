@@ -53,3 +53,19 @@ jobs:
         run: python src/verify_v7.py
       - name: Replay recorded GPU calls and independently check V7 evidence
         run: python src/verify_all_evidence.py
+      - name: Build and open offline evidence viewer
+        run: |
+          python src/explore.py
+          google-chrome --headless --disable-gpu --dump-dom "file://$PWD/results/explorer.html" > "$RUNNER_TEMP/viewer.html"
+          python - "$RUNNER_TEMP/viewer.html" <<'PY'
+          import sys
+          from pathlib import Path
+          dom = Path(sys.argv[1]).read_text().split("<script>")[0]
+          assert '60/60 · P-' in dom and '11/24 clean cases' in dom
+          assert 'Strong single · ACCEPT' in dom and 'Structured · ACCEPT' in dom
+          assert dom.count('src="data:image/png;base64,') == 2
+          PY
+      - name: Exercise offline evidence viewer interactions
+        run: |
+          python -m pip install playwright==1.52.0
+          python tests/browser_explorer.py
