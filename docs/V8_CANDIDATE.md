@@ -1,7 +1,6 @@
 # V8 independent evidence candidate — experimental
 
-**Status:** CPU policy tests only. No GPU results, no accuracy claim, and no
-replacement of V7. This branch is not a submission artifact.
+**Status:** Isolated research prototype, not the submission operating point. CPU policy tests and recorded hosted mark replay only. The paired candidate has no successful prospective validation. V7 Structured remains the default; no runtime or frozen-evidence change is made to V6/V7.
 
 ## Motivation
 
@@ -64,3 +63,26 @@ runner: it does not itself verify model file hashes or score against gold.
 5. Hold promotion if any criterion fails or is not measured. Commit fresh
    evidence under a new version only. Preserve V7 as the currently validated
    baseline. A short calibration run cannot clear the prospective gate.
+
+## Deadline completion: research-only merge scope
+
+The repository owner requested completion of PR #7 as an experimental component.
+This is not owner approval of V8's proposed promotion criteria or an independent
+validation of model accuracy. The prospective gate above remains NO-GO.
+
+The separate mark-response boundary guard checks the exact object contract without
+repairing scalars or accepting documents. It does not integrate into the paired
+candidate (the contracts differ). Its executable replay verifies capture, prompt,
+crop and case identity before scoring against fixture gold. The observed 8/8
+reviews, 0/8 strict correct, 6/8 scalar-label correct, 0/5 false present and 0/2
+unclear recall are containment/diagnostics, not a clean-case utility gain.
+
+```bash
+PYTHONPATH=src python -m v8.replay_playground
+python -m unittest discover -s tests -p 'test_v8*.py' -v
+```
+
+The pinned [Kaggle crop pilot](https://www.kaggle.com/code/rudra4shiva/patram-receipt-mark-development-pilot/log?scriptVersionId=389498039)
+was still queued with 0 B output after 41 minutes on 28 December. The CPU
+replay is an alternative for reproducible investigation, not a substitute for
+fresh pinned inference. Do not report V8 as a validated benchmark result.
