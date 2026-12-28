@@ -1,0 +1,22 @@
+{
+  "baseline_commit": "ed1aa87ba9af35a94142134c9ae4dce3886bcff3",
+  "compared": [
+    "route",
+    "state",
+    "reasons",
+    "evidence",
+    "calls"
+  ],
+  "completed_records_matched": 119,
+  "error_records_matched": 1,
+  "independent_case_ledger_match": true,
+  "independent_metrics_match": true,
+  "limitations": [
+    "prompt text and per-call pixel hash were not recorded",
+    "timings are preserved telemetry, not rerun",
+    "checksums are not signatures; labels are generator-authored"
+  ],
+  "recorded_calls_consumed": 225,
+  "records_matched": 120,
+  "scope": "recorded-response replay; not fresh model inference or authenticated capture"
+}
