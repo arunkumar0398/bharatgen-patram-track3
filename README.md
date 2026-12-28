@@ -69,3 +69,7 @@ Use a compatible CUDA GPU and Python environment. Review the pinned model's acce
     python src/cord_eval_v2.py --model-dir assets/model
 
 Historical CPU rescore: `python src/rescore_v1.py --output results/rescored_local`. For the fresh run use the Kaggle notebook and its fresh evidence archive. Scoring normalization was corrected after inference. The synthetic seal probe is template-specific. Model weights and CORD images are excluded and restored under their respective terms. See README_CORRECTIONS.md for historical context.
+
+## Additional evaluation preparation
+
+[Version 6 case-level evidence card](docs/audit-v6/README.md) (saved-output replay). [Prospective evaluation protocol](protocols/v7_protocol.md) describes a prepared 60-case benchmark; no fresh inference results yet.
