@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "src/v7/generate_cases.py": "c87a2ffe14af7ced420fdf1ddcc5812a4eb3ca500f70c2cb8f1b64199190a8f2",
+    "src/v7/run_prospective.py": "4979402d1c429cad0081c6ab3f3112b8ba7261b05b1322f963a2a629b754f5a7",
+    "protocols/v7_protocol.md": "65ddc65910f2550710bc5a3ff8d2090d2f4e1d2d5fdb90371a1ea0b8a9c94867",
+    "src/pipeline.py": "2f67d3677808170979c2ff6c10bf37b33b6c61ed91c9017f512fe45b6a517399",
+    "src/pipeline_v2.py": "443459e2be2691c5d298a5aef1c9dfe50bc9fa5f40627a86537609f17a3df1bc",
+    "src/pipeline_v3.py": "2c32bb37cd20dac6c9f90d986ea0373f9b616ac11047ce59e0f36c320ad9cbc9",
+    "src/evaluate_v3.py": "3b0e840846d59e7fb6ebb20c4317fc87f6772b7d19fa907e583b7b753ee792eb",
+    "src/rescore_v1.py": "9e70d2a204c22ff45df9a06ce73f8543e66d275f78ec6bb26ffa8104f9a2e834",
+    "model_manifest.json": "8709a85c532527e820ed500c7e2285bb69024448f658873d28d682d6eab13ad9",
+    "assets/model_checksums.json": "217ddd97491d865265dad359a9831e6d6fe8ccab2b01d6ecdf108b81825a4459"
+  },
+  "manifest_sha256": "bea721dfcdddc4f0258c6f44459fde61cc4af12fc030132caa93ada1a9874e62",
+  "gold_sha256": "d1a7a3e49249f745494ce4fb76f8cc626c18f6ce548b0b0c6d1cfc1eed028a55"
+}
