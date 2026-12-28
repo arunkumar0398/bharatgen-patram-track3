@@ -33,3 +33,6 @@ class FailureLabTests(unittest.TestCase):
             self.assertEqual((OUT / name).read_text(), content)
         summary = json.loads((OUT / "summary.json").read_text())
         self.assertEqual(sum(summary["transitions"].values()), 60)
+        self.assertEqual(summary["mark_diagnostic"]["ignore_mark"]["wrong_accepts"], 2)
+        self.assertEqual(summary["mark_diagnostic"]["scenario_substitution"]["correct_accepts"], 23)
+        self.assertEqual(summary["mark_diagnostic"]["first_extraction"]["correct_accepts"], 10)

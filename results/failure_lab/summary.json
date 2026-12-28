@@ -1,5 +1,23 @@
 {
   "cases": 60,
+  "mark_diagnostic": {
+    "first_extraction": {
+      "correct_accepts": 10,
+      "correct_routes": 35,
+      "wrong_accepts": 0
+    },
+    "ignore_mark": {
+      "correct_accepts": 23,
+      "correct_routes": 56,
+      "wrong_accepts": 2
+    },
+    "scenario_substitution": {
+      "correct_accepts": 23,
+      "correct_routes": 58,
+      "wrong_accepts": 0
+    }
+  },
+  "mark_diagnostic_scope": "Post-hoc: remove mark-specific flags and substitute receipt mark; scenario substitution uses labels and is not deployable.",
   "random_subset_reference": {
     "accepted": 11,
     "assumption": "Uniform sampling without replacement from 56 baseline accepts",
