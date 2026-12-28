@@ -1,0 +1,13 @@
+method,expected,ACCEPT,SEND_FOR_REVIEW,ABSTAIN
+single_original,ACCEPT,4,0,0
+single_original,SEND_FOR_REVIEW,10,0,0
+single_original,ABSTAIN,4,0,2
+single_strong,ACCEPT,4,0,0
+single_strong,SEND_FOR_REVIEW,10,0,0
+single_strong,ABSTAIN,6,0,0
+structured,ACCEPT,3,0,1
+structured,SEND_FOR_REVIEW,0,8,2
+structured,ABSTAIN,0,1,5
+verified,ACCEPT,0,0,4
+verified,SEND_FOR_REVIEW,0,6,4
+verified,ABSTAIN,0,0,6

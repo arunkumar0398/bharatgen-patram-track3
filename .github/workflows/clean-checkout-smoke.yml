@@ -49,3 +49,5 @@ jobs:
           python src/verify_audit.py
           python src/audit_v6.py --predictions evidence/v6/normalized_answers.json --labels references/labels.json --output results/audit_v6/decisions.json
           python src/evidence_report.py results/audit_v6/decisions.json
+      - name: Verify and replay prospective GPU evidence
+        run: python src/verify_v7.py

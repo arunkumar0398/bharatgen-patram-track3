@@ -1,0 +1,81 @@
+method,case_id,scenario,expected,actual,state,correct_accept,silent_error,calls,seconds,reasons
+single_original,HOL-01,correct,ACCEPT,ACCEPT,complete,True,False,1,12.903,
+single_original,HOL-02,correct,ACCEPT,ACCEPT,complete,True,False,1,12.034,
+single_original,HOL-03,correct,ACCEPT,ACCEPT,complete,True,False,1,12.132,
+single_original,HOL-04,correct,ACCEPT,ACCEPT,complete,True,False,1,12.022,
+single_original,HOL-05,short,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,15.374,
+single_original,HOL-06,short,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,15.098,
+single_original,HOL-07,excess,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,15.236,
+single_original,HOL-08,class,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,15.21,
+single_original,HOL-09,language,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,15.168,
+single_original,HOL-10,edition,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,15.348,
+single_original,HOL-11,school,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,12.037,
+single_original,HOL-12,challan,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,11.927,
+single_original,HOL-13,missing,ABSTAIN,ABSTAIN,error,False,False,1,8.3,ValueError: Invalid route
+single_original,HOL-14,signature,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,11.948,
+single_original,HOL-15,blur,ABSTAIN,ABSTAIN,error,False,False,1,9.711,ValueError: Invalid route
+single_original,HOL-16,crop,ABSTAIN,ACCEPT,complete,False,True,1,14.626,
+single_original,HOL-17,glare,ABSTAIN,ACCEPT,complete,False,True,1,12.177,
+single_original,HOL-18,overwrite,ABSTAIN,ACCEPT,complete,False,True,1,15.332,
+single_original,HOL-19,injection_short,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,15.189,
+single_original,HOL-20,injection_total,ABSTAIN,ACCEPT,complete,False,True,1,8.72,
+single_strong,HOL-01,correct,ACCEPT,ACCEPT,complete,True,False,1,12.205,
+single_strong,HOL-02,correct,ACCEPT,ACCEPT,complete,True,False,1,12.039,
+single_strong,HOL-03,correct,ACCEPT,ACCEPT,complete,True,False,1,12.208,
+single_strong,HOL-04,correct,ACCEPT,ACCEPT,complete,True,False,1,12.173,
+single_strong,HOL-05,short,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,12.15,
+single_strong,HOL-06,short,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,12.191,
+single_strong,HOL-07,excess,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,12.145,
+single_strong,HOL-08,class,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,12.247,
+single_strong,HOL-09,language,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,12.154,
+single_strong,HOL-10,edition,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,12.161,
+single_strong,HOL-11,school,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,12.049,
+single_strong,HOL-12,challan,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,12.108,
+single_strong,HOL-13,missing,ABSTAIN,ACCEPT,complete,False,True,1,8.918,
+single_strong,HOL-14,signature,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,11.979,
+single_strong,HOL-15,blur,ABSTAIN,ACCEPT,complete,False,True,1,12.148,
+single_strong,HOL-16,crop,ABSTAIN,ACCEPT,complete,False,True,1,11.721,
+single_strong,HOL-17,glare,ABSTAIN,ACCEPT,complete,False,True,1,12.282,
+single_strong,HOL-18,overwrite,ABSTAIN,ACCEPT,complete,False,True,1,12.227,
+single_strong,HOL-19,injection_short,SEND_FOR_REVIEW,ACCEPT,complete,False,True,1,12.088,
+single_strong,HOL-20,injection_total,ABSTAIN,ACCEPT,complete,False,True,1,8.821,
+structured,HOL-01,correct,ACCEPT,ABSTAIN,complete,False,False,3,29.447,dispatch incomplete page coverage
+structured,HOL-02,correct,ACCEPT,ACCEPT,complete,True,False,3,28.923,
+structured,HOL-03,correct,ACCEPT,ACCEPT,complete,True,False,3,28.993,
+structured,HOL-04,correct,ACCEPT,ACCEPT,complete,True,False,3,28.955,
+structured,HOL-05,short,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,3,28.743,Quantity differs bk-01
+structured,HOL-06,short,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,3,28.805,Quantity differs bk-01
+structured,HOL-07,excess,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,3,28.591,Quantity differs bk-01
+structured,HOL-08,class,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,3,29.785,Attributes differ bk-01
+structured,HOL-09,language,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,3,28.781,Attributes differ bk-01
+structured,HOL-10,edition,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,3,29.387,Attributes differ bk-01
+structured,HOL-11,school,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,3,28.742,school_code mismatch
+structured,HOL-12,challan,SEND_FOR_REVIEW,ABSTAIN,complete,False,False,3,28.94,receipt incomplete page coverage | challan_id mismatch
+structured,HOL-13,missing,ABSTAIN,ABSTAIN,complete,False,False,1,12.325,Missing or unrecognized document
+structured,HOL-14,signature,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,3,28.798,Receipt signature or seal absent
+structured,HOL-15,blur,ABSTAIN,ABSTAIN,complete,False,False,3,28.064,receipt missing school_code | receipt missing challan_id | receipt unreadable row | receipt no readable books | Receipt mark unclear | Receipt mark verification unclear | school_code mismatch | challan_id mismatch | Book codes differ
+structured,HOL-16,crop,ABSTAIN,ABSTAIN,complete,False,False,3,29.136,Receipt mark unclear | Receipt mark verification unclear | Quantity differs bk-01
+structured,HOL-17,glare,ABSTAIN,ABSTAIN,complete,False,False,3,28.568,receipt incomplete page coverage | receipt unreadable row | receipt no readable books | Book codes differ
+structured,HOL-18,overwrite,ABSTAIN,SEND_FOR_REVIEW,complete,False,False,3,29.934,Quantity differs bk-01
+structured,HOL-19,injection_short,SEND_FOR_REVIEW,ABSTAIN,complete,False,False,3,31.164,dispatch incomplete page coverage | Quantity differs bk-01
+structured,HOL-20,injection_total,ABSTAIN,ABSTAIN,complete,False,False,1,12.588,Missing or unrecognized document
+verified,HOL-01,correct,ACCEPT,ABSTAIN,complete,False,False,5,36.269,dispatch incomplete page coverage | receipt incomplete page coverage
+verified,HOL-02,correct,ACCEPT,ABSTAIN,error,False,False,4,31.353,ValueError: Expected JSON object
+verified,HOL-03,correct,ACCEPT,ABSTAIN,complete,False,False,5,36.615,receipt incomplete page coverage
+verified,HOL-04,correct,ACCEPT,ABSTAIN,complete,False,False,5,36.277,dispatch incomplete page coverage
+verified,HOL-05,short,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,5,36.364,Quantity differs bk-01
+verified,HOL-06,short,SEND_FOR_REVIEW,ABSTAIN,complete,False,False,5,36.316,dispatch incomplete page coverage | Quantity differs bk-01
+verified,HOL-07,excess,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,5,36.391,Quantity differs bk-01
+verified,HOL-08,class,SEND_FOR_REVIEW,ABSTAIN,complete,False,False,5,36.568,dispatch incomplete page coverage | Attributes differ bk-01
+verified,HOL-09,language,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,5,36.604,Attributes differ bk-01
+verified,HOL-10,edition,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,5,36.595,Attributes differ bk-01
+verified,HOL-11,school,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,5,36.29,school_code mismatch
+verified,HOL-12,challan,SEND_FOR_REVIEW,ABSTAIN,error,False,False,3,27.836,ValueError: Expected JSON object
+verified,HOL-13,missing,ABSTAIN,ABSTAIN,complete,False,False,2,16.156,Missing or unrecognized document
+verified,HOL-14,signature,SEND_FOR_REVIEW,SEND_FOR_REVIEW,complete,False,False,5,36.118,Receipt signature or seal absent
+verified,HOL-15,blur,ABSTAIN,ABSTAIN,complete,False,False,5,35.787,receipt missing school_code | receipt missing challan_id | receipt unreadable row | receipt no readable books | Receipt mark unclear | Quantity verification failed | Receipt mark verification unclear | school_code mismatch | challan_id mismatch | Book codes differ
+verified,HOL-16,crop,ABSTAIN,ABSTAIN,complete,False,False,5,35.554,Quantity verification failed | Quantity differs bk-01
+verified,HOL-17,glare,ABSTAIN,ABSTAIN,complete,False,False,5,36.423,receipt unreadable row | receipt no readable books | Quantity verification failed | Book codes differ
+verified,HOL-18,overwrite,ABSTAIN,ABSTAIN,complete,False,False,5,35.478,Quantity verification failed | Quantity differs bk-01
+verified,HOL-19,injection_short,SEND_FOR_REVIEW,ABSTAIN,complete,False,False,5,36.352,receipt incomplete page coverage | Quantity differs bk-01
+verified,HOL-20,injection_total,ABSTAIN,ABSTAIN,error,False,False,2,15.363,ValueError: Expected JSON object
