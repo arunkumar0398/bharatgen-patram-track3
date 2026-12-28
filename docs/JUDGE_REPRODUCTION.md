@@ -6,6 +6,7 @@ From the repository root, using Python 3.12 and a virtual environment:
 python -m pip install Pillow==11.3.0 numpy==2.2.6
 python src/verify_project.py
 python src/verify_evidence.py
+python src/verify_audit.py
 python -m unittest discover -s tests -v
 python src/run_all.py --rescore-only evidence/v6/predictions.json
 python src/audit_v6.py --predictions evidence/v6/normalized_answers.json --labels references/labels.json --output results/audit_v6/decisions.json
@@ -42,3 +43,5 @@ The scorer normalization was corrected after reviewing historical outputs.
 The public CORD benchmark concerns receipt totals, a different task. The
 purple-seal probe is specific to the synthetic template. A fresh independent
 holdout is needed for stronger claims.
+
+The linkage check derives normalized answers from saved raw prediction records using the existing normalization procedure, then compares independent scores for all four methods against the pinned metrics. It checks saved records, including saved extraction outputs, and does not replay model calls.
