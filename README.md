@@ -70,6 +70,15 @@ Use a compatible CUDA GPU and Python environment. Review the pinned model's acce
 
 Historical CPU rescore: `python src/rescore_v1.py --output results/rescored_local`. For the fresh run use the Kaggle notebook and its fresh evidence archive. Scoring normalization was corrected after inference. The synthetic seal probe is template-specific. Model weights and CORD images are excluded and restored under their respective terms. See README_CORRECTIONS.md for historical context.
 
-## Additional evaluation preparation
+## Prospective evaluation (V7, frozen v3 systems)
 
-[Version 6 case-level evidence card](docs/audit-v6/README.md) (saved-output replay). [Prospective evaluation protocol](protocols/v7_protocol.md) describes a prepared 60-case benchmark; no fresh inference results yet.
+A fresh GPU capture of 60 new synthetic cases (24 clean, 36 unsafe) is preserved in [Kaggle Version 2](https://www.kaggle.com/code/rudra4shiva/patram-track-3-v7-prospective-gpu-capture?scriptVersionId=389360726) (private notebook, interactive execution saved with outputs). The exact inputs, separate gold, raw predictions, metrics, provenance and case-level decisions are committed in [evidence/v7](evidence/v7/README.md).
+
+| Method | Silent errors / 60 | Unsafe blocked / 36 | Correct clean accepts / 24 | Routing accuracy |
+|---|---:|---:|---:|---:|
+| Strong single | 32 | 4 | 24 | 45.00% |
+| Structured | 0 | 36 | 11 | 73.33% |
+
+Structured met the two pre-registered safety targets and missed both utility targets (20/24 clean acceptance and 80% routing accuracy). It accepted 11/60 and all 11 were correct. Mark-related false alarms concentrated in layouts 1 and 3. No policy was changed. The two cohorts are synthetic and differ in layout and label mix, so zero observed errors do not establish real-world safety.
+
+CPU-only verification: `python src/verify_v7.py` after installing Pillow and NumPy. See the [frozen protocol](protocols/v7_protocol.md) and [V6 case-level audit](docs/audit-v6/README.md). The original two-page write-up remains the V6 submission document.

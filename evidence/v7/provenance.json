@@ -1,0 +1,13 @@
+{
+  "capture_date": "2026-12-28",
+  "kaggle_version_url": "https://www.kaggle.com/code/rudra4shiva/patram-track-3-v7-prospective-gpu-capture?scriptVersionId=389360726",
+  "kaggle_version": 2,
+  "execution": "Interactive GPU capture, preserved through Quick Save with outputs; initial batch version 1 was cancelled while queued.",
+  "accelerator_selected": "GPU T4 x2",
+  "model_device_reported": "Tesla T4; CUDA:0",
+  "capture_source_commit": "53556494926d23514352629f804f50cb6b685358",
+  "model_revision": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+  "gold_handling": "Separate gold JSON retained outside GPU runtime until capture manifest existed; CPU rescore after downloading raw predictions.",
+  "notebook_visibility": "Private at preservation time; exact synthetic inputs and captured outputs are included here for independent CPU replay.",
+  "scope": "Frozen v3 methods on v7 synthetic data; no policy tuning, independent custody, or population-level guarantee claimed."
+}

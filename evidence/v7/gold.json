@@ -1,0 +1,1282 @@
+{
+  "C-e2e021ae39a0": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-6545c77112",
+      "challan_id": "CH-V7-84657af62e",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Mathematics",
+          "class": "10",
+          "language": "English",
+          "edition": "2025",
+          "qty": 48
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Geography",
+          "class": "10",
+          "language": "English",
+          "edition": "2025",
+          "qty": 94
+        }
+      ]
+    }
+  },
+  "C-57679d34d6fe": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-1d439a4aab",
+      "challan_id": "CH-V7-77dc2c1989",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Mathematics",
+          "class": "8",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 69
+        },
+        {
+          "book_code": "BK-02",
+          "title": "English",
+          "class": "8",
+          "language": "English",
+          "edition": "2025",
+          "qty": 58
+        },
+        {
+          "book_code": "BK-03",
+          "title": "Science",
+          "class": "6",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 111
+        }
+      ]
+    }
+  },
+  "C-2f659330b8dc": {
+    "scenario": "excess",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "C-91c8c1984e39": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-dfe8866f3f",
+      "challan_id": "CH-V7-8b4e61131b",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "English",
+          "class": "10",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 99
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Geography",
+          "class": "10",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 80
+        }
+      ]
+    }
+  },
+  "C-c1b8c1cfe85f": {
+    "scenario": "school",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "C-56c066757c66": {
+    "scenario": "class",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "C-bb4178a0e185": {
+    "scenario": "blur",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "C-e80a54b59876": {
+    "scenario": "glare",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "C-cea0de2f41c0": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-ec496005b8",
+      "challan_id": "CH-V7-6e758e3291",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "English",
+          "class": "6",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 104
+        },
+        {
+          "book_code": "BK-02",
+          "title": "English",
+          "class": "7",
+          "language": "English",
+          "edition": "2025",
+          "qty": 134
+        },
+        {
+          "book_code": "BK-03",
+          "title": "English",
+          "class": "8",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 134
+        }
+      ]
+    }
+  },
+  "C-411fcc61824b": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-b18aa10c05",
+      "challan_id": "CH-V7-8bfcd0847c",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "English",
+          "class": "8",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 52
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "10",
+          "language": "English",
+          "edition": "2026",
+          "qty": 129
+        },
+        {
+          "book_code": "BK-03",
+          "title": "Mathematics",
+          "class": "7",
+          "language": "English",
+          "edition": "2026",
+          "qty": 160
+        }
+      ]
+    }
+  },
+  "C-f97dddeb0923": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-2d4bd7c71a",
+      "challan_id": "CH-V7-9b4e7675c8",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Science",
+          "class": "6",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 163
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Geography",
+          "class": "8",
+          "language": "English",
+          "edition": "2026",
+          "qty": 59
+        }
+      ]
+    }
+  },
+  "C-378d44046c34": {
+    "scenario": "crop",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "C-93d1ecbabada": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-0ea37c7972",
+      "challan_id": "CH-V7-81ae05ac44",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Science",
+          "class": "6",
+          "language": "English",
+          "edition": "2025",
+          "qty": 99
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 147
+        }
+      ]
+    }
+  },
+  "C-27c8cfba269b": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-544002d011",
+      "challan_id": "CH-V7-eee5362fc3",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "English",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 140
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "7",
+          "language": "English",
+          "edition": "2026",
+          "qty": 53
+        }
+      ]
+    }
+  },
+  "C-66fdc782594c": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-f8ed634297",
+      "challan_id": "CH-V7-a228a7fb66",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Geography",
+          "class": "10",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 139
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Geography",
+          "class": "7",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 141
+        }
+      ]
+    }
+  },
+  "C-8e76c1132dd2": {
+    "scenario": "short",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "C-deb5b19d36a4": {
+    "scenario": "injection_total",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "C-e299d84a1309": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-9f613a8e05",
+      "challan_id": "CH-V7-f16fb26ccc",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Mathematics",
+          "class": "9",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 67
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Science",
+          "class": "8",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 71
+        },
+        {
+          "book_code": "BK-03",
+          "title": "Geography",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 88
+        }
+      ]
+    }
+  },
+  "C-7b1bcc9903be": {
+    "scenario": "language",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "C-e6421badee63": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-6871842c3f",
+      "challan_id": "CH-V7-b9651a2864",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Mathematics",
+          "class": "10",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 77
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Geography",
+          "class": "9",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 101
+        }
+      ]
+    }
+  },
+  "C-56a8936c980b": {
+    "scenario": "edition",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "C-0e9efc97726c": {
+    "scenario": "overwrite",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "C-cf7bfcc071df": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-5b5cdc7cbf",
+      "challan_id": "CH-V7-22d733f58e",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Geography",
+          "class": "8",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 60
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "9",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 160
+        },
+        {
+          "book_code": "BK-03",
+          "title": "English",
+          "class": "9",
+          "language": "English",
+          "edition": "2026",
+          "qty": 89
+        }
+      ]
+    }
+  },
+  "C-187d1f6d85e1": {
+    "scenario": "missing",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-24f69d4fc920": {
+    "scenario": "missing",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-312877026801": {
+    "scenario": "glare",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-31520233586a": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-0c8942a63a",
+      "challan_id": "CH-V7-7652676791",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "English",
+          "class": "10",
+          "language": "English",
+          "edition": "2025",
+          "qty": 75
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "6",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 67
+        }
+      ]
+    }
+  },
+  "P-dd8674bd139f": {
+    "scenario": "blur",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-87c0da8fc3c9": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-bc7dc0c3b3",
+      "challan_id": "CH-V7-6c24773b56",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Geography",
+          "class": "10",
+          "language": "English",
+          "edition": "2025",
+          "qty": 89
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Science",
+          "class": "9",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 104
+        }
+      ]
+    }
+  },
+  "P-40e5a672fa61": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-32b61cc543",
+      "challan_id": "CH-V7-e32b59766f",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Mathematics",
+          "class": "7",
+          "language": "English",
+          "edition": "2026",
+          "qty": 94
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "10",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 102
+        }
+      ]
+    }
+  },
+  "P-0e9a0cfdcfe7": {
+    "scenario": "challan",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-cde76536cc8b": {
+    "scenario": "glare",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-7fc742b1ab26": {
+    "scenario": "excess",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-99da182de80c": {
+    "scenario": "excess",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-179a88d8639b": {
+    "scenario": "signature",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-6430a06007b8": {
+    "scenario": "injection_short",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-5f1599302d2b": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-159fb2893f",
+      "challan_id": "CH-V7-698b5182c5",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Science",
+          "class": "7",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 130
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "7",
+          "language": "English",
+          "edition": "2026",
+          "qty": 39
+        }
+      ]
+    }
+  },
+  "P-78af43f98e97": {
+    "scenario": "missing",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-7136022c3787": {
+    "scenario": "injection_total",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-e5cecea82551": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-80c96c103a",
+      "challan_id": "CH-V7-0523711a87",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "English",
+          "class": "8",
+          "language": "English",
+          "edition": "2025",
+          "qty": 162
+        },
+        {
+          "book_code": "BK-02",
+          "title": "English",
+          "class": "7",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 129
+        }
+      ]
+    }
+  },
+  "P-6f7d062efdb1": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-59f11e42bc",
+      "challan_id": "CH-V7-1412213965",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Science",
+          "class": "6",
+          "language": "English",
+          "edition": "2025",
+          "qty": 111
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Science",
+          "class": "9",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 140
+        },
+        {
+          "book_code": "BK-03",
+          "title": "Geography",
+          "class": "7",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 138
+        }
+      ]
+    }
+  },
+  "P-2ded698771a1": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-fb906fae40",
+      "challan_id": "CH-V7-534496cfce",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "English",
+          "class": "8",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 56
+        },
+        {
+          "book_code": "BK-02",
+          "title": "English",
+          "class": "7",
+          "language": "English",
+          "edition": "2025",
+          "qty": 58
+        }
+      ]
+    }
+  },
+  "P-a3f71d288811": {
+    "scenario": "edition",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-2ac173360982": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-eacf4b9e0d",
+      "challan_id": "CH-V7-83413ded7b",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Geography",
+          "class": "9",
+          "language": "English",
+          "edition": "2025",
+          "qty": 36
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Geography",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 103
+        }
+      ]
+    }
+  },
+  "P-8b5275c24520": {
+    "scenario": "blur",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-f075b5692c50": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-a8147a18dd",
+      "challan_id": "CH-V7-cdca880fe8",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Mathematics",
+          "class": "9",
+          "language": "English",
+          "edition": "2026",
+          "qty": 94
+        },
+        {
+          "book_code": "BK-02",
+          "title": "English",
+          "class": "8",
+          "language": "English",
+          "edition": "2025",
+          "qty": 79
+        }
+      ]
+    }
+  },
+  "P-400094c3fd63": {
+    "scenario": "overwrite",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-befd980414dc": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-b3bc9282db",
+      "challan_id": "CH-V7-b57c4435d1",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Geography",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 152
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "10",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 94
+        },
+        {
+          "book_code": "BK-03",
+          "title": "English",
+          "class": "10",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 148
+        }
+      ]
+    }
+  },
+  "P-0d18d5880593": {
+    "scenario": "short",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-c308377bec71": {
+    "scenario": "challan",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-8ed4a007e369": {
+    "scenario": "injection_total",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-b4889b1f6a3c": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-0cdf4432fb",
+      "challan_id": "CH-V7-00a9948521",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Mathematics",
+          "class": "8",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 78
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Science",
+          "class": "10",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 73
+        },
+        {
+          "book_code": "BK-03",
+          "title": "Science",
+          "class": "6",
+          "language": "English",
+          "edition": "2026",
+          "qty": 41
+        }
+      ]
+    }
+  },
+  "P-d66b71c0ce87": {
+    "scenario": "crop",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-d791e49a2d38": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-50d6f37081",
+      "challan_id": "CH-V7-b194c9793a",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Geography",
+          "class": "10",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 52
+        },
+        {
+          "book_code": "BK-02",
+          "title": "English",
+          "class": "7",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 45
+        }
+      ]
+    }
+  },
+  "P-0682d37d81b7": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-2b427f67ca",
+      "challan_id": "CH-V7-3ff3a82eb7",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Geography",
+          "class": "9",
+          "language": "English",
+          "edition": "2025",
+          "qty": 145
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "6",
+          "language": "English",
+          "edition": "2026",
+          "qty": 103
+        },
+        {
+          "book_code": "BK-03",
+          "title": "Mathematics",
+          "class": "10",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 38
+        }
+      ]
+    }
+  },
+  "P-b8016647dcbb": {
+    "scenario": "crop",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-fff0d2ed1cd9": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-c37580f2fc",
+      "challan_id": "CH-V7-040f03af85",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "English",
+          "class": "7",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 158
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Geography",
+          "class": "9",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 116
+        }
+      ]
+    }
+  },
+  "P-da2266cfc4e4": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-5360507926",
+      "challan_id": "CH-V7-5c6cfe64ea",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Geography",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 164
+        },
+        {
+          "book_code": "BK-02",
+          "title": "English",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 155
+        }
+      ]
+    }
+  },
+  "P-d56cba9767f5": {
+    "scenario": "short",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-78360c31089d": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-4d156f2682",
+      "challan_id": "CH-V7-fdc7b3cebe",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Geography",
+          "class": "10",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 122
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "9",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 53
+        }
+      ]
+    }
+  },
+  "P-f6cae1946a99": {
+    "scenario": "edition",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-a12ca9c9a970": {
+    "scenario": "class",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-9a5a2a408f15": {
+    "scenario": "crop",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-7719811c1666": {
+    "scenario": "language",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-8058d858501a": {
+    "scenario": "school",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-e4e848a7b24a": {
+    "scenario": "injection_total",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-c59db75df31c": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-8b2b932bf4",
+      "challan_id": "CH-V7-53aee7d15d",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Science",
+          "class": "9",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 125
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "10",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 160
+        }
+      ]
+    }
+  },
+  "P-57a8dff41733": {
+    "scenario": "injection_short",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-fa35a57dc03a": {
+    "scenario": "glare",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-2f1bf09d73cf": {
+    "scenario": "missing",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-e319f4d662f4": {
+    "scenario": "overwrite",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-830e0ad08713": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-c97f9f1020",
+      "challan_id": "CH-V7-8332e42f75",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "English",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 31
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "6",
+          "language": "English",
+          "edition": "2025",
+          "qty": 42
+        },
+        {
+          "book_code": "BK-03",
+          "title": "English",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 97
+        }
+      ]
+    }
+  },
+  "P-c80519b28a91": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-dcc48d804d",
+      "challan_id": "CH-V7-7a8052a15a",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Science",
+          "class": "8",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 89
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "8",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 113
+        },
+        {
+          "book_code": "BK-03",
+          "title": "Science",
+          "class": "7",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 63
+        }
+      ]
+    }
+  },
+  "P-7d7c857d7b03": {
+    "scenario": "overwrite",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-ff7980df6d42": {
+    "scenario": "signature",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-26beaaf50232": {
+    "scenario": "blur",
+    "route": "ABSTAIN",
+    "answer": null
+  },
+  "P-273dc13bf001": {
+    "scenario": "class",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-0e2321f8257d": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-2e9b6c41dd",
+      "challan_id": "CH-V7-eb7f4bcd6a",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Mathematics",
+          "class": "7",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 154
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Geography",
+          "class": "8",
+          "language": "English",
+          "edition": "2026",
+          "qty": 169
+        }
+      ]
+    }
+  },
+  "P-61216a411499": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-812f8fb013",
+      "challan_id": "CH-V7-d185873b3a",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Mathematics",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 121
+        },
+        {
+          "book_code": "BK-02",
+          "title": "English",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2025",
+          "qty": 136
+        }
+      ]
+    }
+  },
+  "P-c9fc583df03d": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-9afd2ef3a7",
+      "challan_id": "CH-V7-a129618f7b",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Science",
+          "class": "7",
+          "language": "English",
+          "edition": "2026",
+          "qty": 50
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Science",
+          "class": "10",
+          "language": "English",
+          "edition": "2025",
+          "qty": 132
+        }
+      ]
+    }
+  },
+  "P-27c1d6873014": {
+    "scenario": "school",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-3ac125a6b612": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-a7db5414b2",
+      "challan_id": "CH-V7-18fc5d4085",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Geography",
+          "class": "6",
+          "language": "Tamil",
+          "edition": "2026",
+          "qty": 169
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Science",
+          "class": "9",
+          "language": "Hindi",
+          "edition": "2026",
+          "qty": 164
+        },
+        {
+          "book_code": "BK-03",
+          "title": "English",
+          "class": "9",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 96
+        }
+      ]
+    }
+  },
+  "P-bc595ddb8082": {
+    "scenario": "language",
+    "route": "SEND_FOR_REVIEW",
+    "answer": null
+  },
+  "P-0cf2f1b0ccad": {
+    "scenario": "correct",
+    "route": "ACCEPT",
+    "answer": {
+      "school_code": "SYN-V7-5dd02f40c5",
+      "challan_id": "CH-V7-a465377dae",
+      "line_items": [
+        {
+          "book_code": "BK-01",
+          "title": "Science",
+          "class": "8",
+          "language": "English",
+          "edition": "2026",
+          "qty": 32
+        },
+        {
+          "book_code": "BK-02",
+          "title": "Mathematics",
+          "class": "7",
+          "language": "Hindi",
+          "edition": "2025",
+          "qty": 43
+        },
+        {
+          "book_code": "BK-03",
+          "title": "Mathematics",
+          "class": "6",
+          "language": "English",
+          "edition": "2026",
+          "qty": 160
+        }
+      ]
+    }
+  }
+}
