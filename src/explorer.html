@@ -15,7 +15,7 @@ summary{cursor:pointer;color:#126452;font-weight:600}pre,code{white-space:pre-wr
 strong{color:#09634e}.bad{color:#a23616}p{margin:7px 0}details{margin:10px 0}
 @media(max-width:760px){.grid{grid-template-columns:1fr;gap:0}article{padding:10px}}
 </style>
-<header><small>PATRAM 1.5　 /　 TRACK 3</small><h1>Textbook reconciliation</h1>Recorded GPU outputs · Synthetic documents · Offline audit</header>
+<header><small>PATRAM 1.5　 /　 TRACK 3</small><h1>Textbook reconciliation</h1>Recorded GPU outputs · Synthetic documents · Offline policy replay</header>
 <main>
 <div class="grid" id="summary"></div>
 <details><summary>V7 capture hashes and limitations</summary><pre id="hash"></pre>
@@ -38,6 +38,7 @@ for(const [key,title] of [['v6','V6 · Historical holdout'],['v7','V7 · Prospec
  add(panel,'strong','Structured · '+m.silent_errors+'/'+m.total+' silent errors')
  add(panel,'p',(m.accepted-m.silent_errors)+'/'+m.clean_cases+' clean cases accepted correctly · '+(100*m.routing_accuracy).toFixed(1)+'% routing accuracy')
  add(panel,'p','Strong single · '+data[key].single_strong.silent_errors+'/'+m.total+' silent errors')
+ if(key==='v7')add(panel,'p','Safety targets met; both utility targets missed (clean recall and routing accuracy).').className='bad'
 }
 $('hash').textContent=JSON.stringify(data.provenance,null,2)
 $('download').href=URL.createObjectURL(new Blob([data.csv],{type:'text/csv'}))

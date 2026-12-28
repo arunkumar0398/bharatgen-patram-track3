@@ -65,3 +65,7 @@ jobs:
           assert 'Strong single · ACCEPT' in dom and 'Structured · ACCEPT' in dom
           assert dom.count('src="data:image/png;base64,') == 2
           PY
+      - name: Exercise offline evidence viewer interactions
+        run: |
+          python -m pip install playwright==1.52.0
+          python tests/browser_explorer.py
