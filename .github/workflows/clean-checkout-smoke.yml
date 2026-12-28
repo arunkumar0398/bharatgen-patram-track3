@@ -46,5 +46,6 @@ jobs:
       - name: Independently audit saved decisions
         run: |
           python src/verify_evidence.py
+          python src/verify_audit.py
           python src/audit_v6.py --predictions evidence/v6/normalized_answers.json --labels references/labels.json --output results/audit_v6/decisions.json
           python src/evidence_report.py results/audit_v6/decisions.json
