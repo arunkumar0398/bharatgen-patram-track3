@@ -43,6 +43,8 @@ Verified is a stricter ablation with zero textbook acceptance coverage and undef
 - docs/ contains the two-page write-up, demo script and submission checklist.
 - ATTRIBUTION.md records model and benchmark sources.
 
+[Judge reproduction and independent evidence audit](docs/JUDGE_REPRODUCTION.md)
+
 ## Reproduce
 
 Run the full evaluation with one command after installing dependencies and obtaining model access.
