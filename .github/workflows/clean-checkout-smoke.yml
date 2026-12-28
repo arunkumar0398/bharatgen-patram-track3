@@ -69,3 +69,6 @@ jobs:
         run: |
           python -m pip install playwright==1.52.0
           python tests/browser_explorer.py
+
+      - name: Verify paired failure analysis
+        run: python src/failure_lab.py

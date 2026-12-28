@@ -1,0 +1,18 @@
+{
+  "cases": 60,
+  "random_subset_reference": {
+    "accepted": 11,
+    "assumption": "Uniform sampling without replacement from 56 baseline accepts",
+    "expected_wrong": 6.285714285714286
+  },
+  "scope": "Post-hoc V7 paired analysis of saved decisions",
+  "transitions": {
+    "ABSTAIN -> ABSTAIN": 3,
+    "correct_accept -> ABSTAIN": 2,
+    "correct_accept -> SEND_FOR_REVIEW": 11,
+    "correct_accept -> correct_accept": 11,
+    "failed -> ABSTAIN": 1,
+    "wrong_accept -> ABSTAIN": 17,
+    "wrong_accept -> SEND_FOR_REVIEW": 15
+  }
+}
